@@ -1,0 +1,231 @@
+# CaveInfo
+{
+	{c000} 4 5 	# ŠK‘w
+	{_eof} 
+}
+5 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 40 	# “GÅ‘å”
+	{f003} 4 20 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.200000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 all_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 metal_light_lv0.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	5 	# num
+	YellowChappy 21 	# weight
+	1 	# type
+	YellowKochappy 22 	# weight
+	0 	# type
+	UjiB 21 	# weight
+	0 	# type
+	Tobi 21 	# weight
+	0 	# type
+	Armor 21 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	2 	# num
+	ahiru 1 	# weight
+	ichigo 1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 1 	# ŠK‚Í‚¶‚ß
+	{f001} 4 1 	# ŠK‚¨‚í‚è
+	{f002} 4 40 	# “GÅ‘å”
+	{f003} 4 20 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.200000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 all_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 metal_light_lv1.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	5 	# num
+	YellowChappy 21 	# weight
+	1 	# type
+	YellowKochappy 22 	# weight
+	0 	# type
+	UjiB 21 	# weight
+	0 	# type
+	Tobi 21 	# weight
+	0 	# type
+	Armor 21 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	2 	# num
+	ahiru 1 	# weight
+	ichigo 1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 2 	# ŠK‚Í‚¶‚ß
+	{f001} 4 2 	# ŠK‚¨‚í‚è
+	{f002} 4 40 	# “GÅ‘å”
+	{f003} 4 20 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.200000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 all_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 metal_light_lv2.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	5 	# num
+	YellowChappy 21 	# weight
+	1 	# type
+	YellowKochappy 22 	# weight
+	0 	# type
+	UjiB 21 	# weight
+	0 	# type
+	Tobi 21 	# weight
+	0 	# type
+	Armor 21 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	2 	# num
+	ahiru 1 	# weight
+	ichigo 1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 3 	# ŠK‚Í‚¶‚ß
+	{f001} 4 3 	# ŠK‚¨‚í‚è
+	{f002} 4 40 	# “GÅ‘å”
+	{f003} 4 20 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.200000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 all_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 metal_light_lv3.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	5 	# num
+	YellowChappy 21 	# weight
+	1 	# type
+	YellowKochappy 22 	# weight
+	0 	# type
+	UjiB 21 	# weight
+	0 	# type
+	Tobi 21 	# weight
+	0 	# type
+	Armor 21 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	2 	# num
+	ahiru 1 	# weight
+	ichigo 1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 4 	# ŠK‚Í‚¶‚ß
+	{f001} 4 4 	# ŠK‚¨‚í‚è
+	{f002} 4 40 	# “GÅ‘å”
+	{f003} 4 20 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.200000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 all_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 metal_light_lv4.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	5 	# num
+	YellowChappy 21 	# weight
+	1 	# type
+	YellowKochappy 22 	# weight
+	0 	# type
+	UjiB 21 	# weight
+	0 	# type
+	Tobi 21 	# weight
+	0 	# type
+	Armor 21 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	2 	# num
+	ahiru 1 	# weight
+	ichigo 1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+ÿÿÿÿÿÿÿ

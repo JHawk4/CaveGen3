@@ -1,0 +1,697 @@
+# Caveinfo - Made with Drought Ender's Cave Creator
+{
+	{c000} 4 10 	# Floor Count
+	{_eof} 
+}
+10 # FloorInfo
+{
+	{f000} 4 0 	# Floor Start
+	{f001} 4 0 	# Floor End
+	{f002} 4 27 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 rakton_snow_test.txt 	# Units File
+	{f009} -1 tutorial_1_light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	8 	# num
+	YellowKochappy 20 	# weight
+	0 	# type
+	Tukushi 4 	# weight
+	6 	# type
+	KareOoinu_s 8 	# weight
+	6 	# type
+	YellowChappy 10 	# weight
+	1 	# type
+	Wtank 20 	# weight
+	1 	# type
+	KareOoinu_l 6 	# weight
+	6 	# type
+	YellowKochappy 20 	# weight
+	0 	# type
+	UjiB 20 	# weight
+	1 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	bead_i 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	2 	# num
+	0 	# captype
+	Egg 10 	# weight
+	1 	# type
+	0 	# captype
+	WhitePom 10 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 1 	# Floor Start
+	{f001} 4 1 	# Floor End
+	{f002} 4 45 	# Teki Spawns
+	{f003} 4 2 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 1 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 chaos_garden2.txt 	# Units File
+	{f009} -1 tutorial_1_light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 1 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	11 	# num
+	KareOoinu_s 14 	# weight
+	6 	# type
+	KareOoinu_l 12 	# weight
+	6 	# type
+	Tukushi 16 	# weight
+	6 	# type
+	Bkabuto_paper_slider 10 	# weight
+	8 	# type
+	Demon 10 	# weight
+	1 	# type
+	Wtank 20 	# weight
+	1 	# type
+	YellowChappy 20 	# weight
+	1 	# type
+	Armor 20 	# weight
+	1 	# type
+	GasOtakara 10 	# weight
+	0 	# type
+	YellowKochappy 60 	# weight
+	0 	# type
+	Ptank 40 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	2 	# num
+	open_archive 10 	# weight
+	empty_space_container 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 2 	# Floor Start
+	{f001} 4 2 	# Floor End
+	{f002} 4 40 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 4 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 chaos_garden.txt 	# Units File
+	{f009} -1 tutorial_1_light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	12 	# num
+	Fkabuto 20 	# weight
+	8 	# type
+	KareOoinu_s 14 	# weight
+	6 	# type
+	KareOoinu_l 12 	# weight
+	6 	# type
+	Tukushi 16 	# weight
+	6 	# type
+	YellowChappy_omegatron 10 	# weight
+	1 	# type
+	YellowKochappy 60 	# weight
+	0 	# type
+	Sarai 10 	# weight
+	0 	# type
+	BombSarai 20 	# weight
+	0 	# type
+	Sokkuri 20 	# weight
+	0 	# type
+	BombSarai 10 	# weight
+	1 	# type
+	YellowChappy 10 	# weight
+	1 	# type
+	Rkabuto 10 	# weight
+	8 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	g_futa_hirosima 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 3 	# Floor Start
+	{f001} 4 3 	# Floor End
+	{f002} 4 28 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 rakton_soil_1.txt 	# Units File
+	{f009} -1 normal_light_lv3.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	11 	# num
+	WaterOtakara 10 	# weight
+	0 	# type
+	ElecBug 40 	# weight
+	0 	# type
+	$1MaroFrog_bead_g 10 	# weight
+	1 	# type
+	HikariKinoko 8 	# weight
+	6 	# type
+	Zenmai 7 	# weight
+	6 	# type
+	Wakame_s 8 	# weight
+	6 	# type
+	ElecHiba 30 	# weight
+	5 	# type
+	PanModoki 10 	# weight
+	1 	# type
+	Catfish 20 	# weight
+	1 	# type
+	MaroFrog 10 	# weight
+	8 	# type
+	WaterOtakara 10 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	bead_h 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	2 	# num
+	0 	# captype
+	Egg 30 	# weight
+	1 	# type
+	0 	# captype
+	$1Bomb 20 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 4 	# Floor Start
+	{f001} 4 4 	# Floor End
+	{f002} 4 30 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 rakton_norhiba.txt 	# Units File
+	{f009} -1 normal_light_lv3.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	13 	# num
+	Zenmai 8 	# weight
+	6 	# type
+	Miulin_ultimate_spinner 10 	# weight
+	8 	# type
+	Hanachirashi 10 	# weight
+	0 	# type
+	Chappy 10 	# weight
+	1 	# type
+	Magaret 4 	# weight
+	6 	# type
+	Kochappy 30 	# weight
+	0 	# type
+	$1Bomb 20 	# weight
+	1 	# type
+	ShijimiChou 10 	# weight
+	1 	# type
+	Hana 10 	# weight
+	0 	# type
+	Chappy 10 	# weight
+	1 	# type
+	Kochappy 30 	# weight
+	0 	# type
+	Kochappy 20 	# weight
+	0 	# type
+	LeafChappy 10 	# weight
+	5 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	permanent_container 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	3 	# num
+	0 	# captype
+	Egg 20 	# weight
+	1 	# type
+	0 	# captype
+	$1Bomb 10 	# weight
+	1 	# type
+	0 	# captype
+	$1Tadpole 10 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 5 	# Floor Start
+	{f001} 4 5 	# Floor End
+	{f002} 4 20 	# Teki Spawns
+	{f003} 4 2 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 rakton_soil_2.txt 	# Units File
+	{f009} -1 suityu_light_lv3.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 1 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	15 	# num
+	OniKurage_bead_p 10 	# weight
+	1 	# type
+	Kurage 10 	# weight
+	1 	# type
+	Kurage 10 	# weight
+	1 	# type
+	Catfish 40 	# weight
+	1 	# type
+	Sokkuri 20 	# weight
+	1 	# type
+	Frog 10 	# weight
+	0 	# type
+	Wakame_l 6 	# weight
+	6 	# type
+	Wakame_s 9 	# weight
+	6 	# type
+	Zenmai 5 	# weight
+	6 	# type
+	Qurione 10 	# weight
+	8 	# type
+	Frog 10 	# weight
+	0 	# type
+	Jigumo 10 	# weight
+	5 	# type
+	Jigumo 10 	# weight
+	5 	# type
+	Catfish 10 	# weight
+	5 	# type
+	Frog 10 	# weight
+	1 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	beef_pyramid 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	4 	# num
+	0 	# captype
+	BluePom 10 	# weight
+	1 	# type
+	0 	# captype
+	Kogane 10 	# weight
+	1 	# type
+	0 	# captype
+	Egg 20 	# weight
+	1 	# type
+	0 	# captype
+	$2Bomb 10 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 6 	# Floor Start
+	{f001} 4 6 	# Floor End
+	{f002} 4 18 	# Teki Spawns
+	{f003} 4 0 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 1 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 1 	# Place Geyser
+	{f008} -1 1_unit_16x17r_conc.txt 	# Units File
+	{f009} -1 yakushima_3_16x17r_light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	10 	# num
+	WhitePom 1 	# weight
+	6 	# type
+	Wealthy 10 	# weight
+	8 	# type
+	Qurione 10 	# weight
+	0 	# type
+	Qurione 20 	# weight
+	1 	# type
+	ShijimiChou 10 	# weight
+	0 	# type
+	Miulin 10 	# weight
+	1 	# type
+	Ooinu_l 3 	# weight
+	6 	# type
+	Ooinu_s 3 	# weight
+	6 	# type
+	RandPom 1 	# weight
+	6 	# type
+	Kogane 10 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	0 	# num
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 7 	# Floor Start
+	{f001} 4 7 	# Floor End
+	{f002} 4 43 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 rakton_garden_1.txt 	# Units File
+	{f009} -1 sniper_light_lv0.ini 	# Lighting File
+	{f00A} -1 hiroba 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 4 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 1 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	16 	# num
+	Sarai 10 	# weight
+	0 	# type
+	Hanachirashi 10 	# weight
+	1 	# type
+	Clover 12 	# weight
+	6 	# type
+	Sokkuri 20 	# weight
+	0 	# type
+	Tanpopo 3 	# weight
+	6 	# type
+	Magaret 4 	# weight
+	6 	# type
+	ElecOtakara 10 	# weight
+	5 	# type
+	Tobi 40 	# weight
+	5 	# type
+	$1BlueChappy_bead_r 10 	# weight
+	8 	# type
+	BlueKochappy 30 	# weight
+	0 	# type
+	BlueKochappy 20 	# weight
+	0 	# type
+	Hanachirashi 10 	# weight
+	0 	# type
+	ElecOtakara 10 	# weight
+	1 	# type
+	Ooinu_s 4 	# weight
+	6 	# type
+	ElecOtakara 10 	# weight
+	0 	# type
+	BlueKochappy 20 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	magical_stage 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	2 	# num
+	0 	# captype
+	Kogane 10 	# weight
+	1 	# type
+	0 	# captype
+	Egg 30 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 8 	# Floor Start
+	{f001} 4 8 	# Floor End
+	{f002} 4 15 	# Teki Spawns
+	{f003} 4 0 	# Treasure Spawns
+	{f004} 4 2 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.150000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 rakton_garden_2_2.txt 	# Units File
+	{f009} -1 suityu_light_lv0.ini 	# Lighting File
+	{f00A} -1 hiroba 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 4 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 1 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	13 	# num
+	SnakeWhite 10 	# weight
+	8 	# type
+	SnakeWhite_pschitt 10 	# weight
+	1 	# type
+	Chappy_universal_sketch 10 	# weight
+	0 	# type
+	Watage 6 	# weight
+	6 	# type
+	Clover 8 	# weight
+	6 	# type
+	HikariKinoko 8 	# weight
+	6 	# type
+	Tukushi 8 	# weight
+	6 	# type
+	Fuefuki 10 	# weight
+	1 	# type
+	Qurione 10 	# weight
+	1 	# type
+	Qurione 10 	# weight
+	1 	# type
+	Kochappy 20 	# weight
+	0 	# type
+	GasHiba 50 	# weight
+	5 	# type
+	Kochappy 20 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	0 	# num
+}
+# Gateinfo
+{
+	2 	# num
+	gate 3000.00 	# life
+	1 	# weight
+	gate 3000.00 	# life
+	1 	# weight
+}
+# Capinfo
+{
+	3 	# num
+	0 	# captype
+	$1BombOtakara 20 	# weight
+	1 	# type
+	0 	# captype
+	Egg 20 	# weight
+	1 	# type
+	0 	# captype
+	Fart 10 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 9 	# Floor Start
+	{f001} 4 9 	# Floor End
+	{f002} 4 1 	# Teki Spawns
+	{f003} 4 0 	# Treasure Spawns
+	{f004} 4 4 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 1 	# Place Geyser
+	{f008} -1 rakton_garden_3.txt 	# Units File
+	{f009} -1 suityu_light_lv4.ini 	# Lighting File
+	{f00A} -1 hiroba 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 1 	# Echo Strength
+	{f012} 4 1 	# Music Type
+	{f013} 4 1 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	HikariKinoko 14 	# weight
+	6 	# type
+	Zenmai 14 	# weight
+	6 	# type
+	Usuba_dashboots 10 	# weight
+	8 	# type
+}
+# Iteminfo
+{
+	0 	# num
+}
+# Gateinfo
+{
+	4 	# num
+	gate 3000.00 	# life
+	1 	# weight
+	gate 3000.00 	# life
+	1 	# weight
+	gate 3000.00 	# life
+	1 	# weight
+	gate 3000.00 	# life
+	1 	# weight
+}
+# Capinfo
+{
+	3 	# num
+	0 	# captype
+	Egg 20 	# weight
+	1 	# type
+	0 	# captype
+	YellowPom 10 	# weight
+	1 	# type
+	0 	# captype
+	BlackPom 10 	# weight
+	1 	# type
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

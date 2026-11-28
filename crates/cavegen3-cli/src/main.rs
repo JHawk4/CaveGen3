@@ -70,7 +70,7 @@ enum Cmd {
     /// List the caves and their sublevel names, for one game or all.
     Caves {
         /// pikmin2, 251, newyear, newyearkaizo, colossal, 216, bikmin, torture, piki2, hallowshaunt,
-        /// hallowshaunteasy or hallowshaunthard.
+        /// hallowshaunteasy, hallowshaunthard or regrown.
         game: Option<String>,
     },
     /// What a sublevel can generate: its limits, teki, treasures, gates, alcove teki and units.

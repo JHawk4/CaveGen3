@@ -1,0 +1,83 @@
+#
+#
+#	units definition file
+#
+#
+4 	# number of units
+# item_cap_snow
+{
+	1 	# version
+	item_cap_snow 	# folername
+	1 1 	# dX/dZ ; cell size
+	0 	# room type
+	0 0 	# room Flags
+	1 	# num doors
+	0 	# index
+	2 0 0 	 # dir/offs/wpindex
+	0 	# door links
+}
+# room_ike3_2_snowb
+{
+	1 	# version
+	room_ike3_2_snowb 	# foldername
+	7 6 	# dX/dZ ; cell size
+	1 	# room type
+	0 1 	# room Flags
+	2 	# num doors
+	0 	# index
+	0 3 0 	# dir/offs/wpindex
+	1 	# door links
+	1412.211182 1 1 	# dist/door-id/tekiflag
+	1 	# index
+	2 3 1 	# dir/offs/wpindex
+	1 	# door links
+	1412.211182 0 1 	# dist/door-id/tekiflag
+}
+# room_block1_3_snow
+{
+	1 	# version
+	room_block1_3_snow 	# foldername
+	4 4 	# dX/dZ ; cell size
+	1 	# room type
+	0 1 	# room Flags
+	3 	# num doors
+	0 	# index
+	0 1 0 	# dir/offs/wpindex
+	2 	# door links
+	762.104004 1 1 	# dist/door-id/tekiflag
+	680.054260 2 1 	# dist/door-id/tekiflag
+	1 	# index
+	2 2 1 	# dir/offs/wpindex
+	2 	# door links
+	762.104004 0 1 	# dist/door-id/tekiflag
+	592.080627 2 1 	# dist/door-id/tekiflag
+	2 	# index
+	3 2 2 	# dir/offs/wpindex
+	2 	# door links
+	680.054260 0 1 	# dist/door-id/tekiflag
+	592.080627 1 1 	# dist/door-id/tekiflag
+}
+# room_mid2_3_snow
+{
+	1 	# version
+	room_mid2_3_snow 	# foldername
+	7 4 	# dX/dZ ; cell size
+	1 	# room type
+	0 1 	# room Flags
+	3 	# num doors
+	0 	# index
+	0 3 0 	# dir/offs/wpindex
+	2 	# door links
+	832.263916 1 1 	# dist/door-id/tekiflag
+	832.263916 2 1 	# dist/door-id/tekiflag
+	1 	# index
+	2 5 1 	# dir/offs/wpindex
+	2 	# door links
+	832.263916 0 1 	# dist/door-id/tekiflag
+	1116.220825 2 1 	# dist/door-id/tekiflag
+	2 	# index
+	2 1 2 	# dir/offs/wpindex
+	2 	# door links
+	832.263916 0 1 	# dist/door-id/tekiflag
+	1116.220825 1 1 	# dist/door-id/tekiflag
+}ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

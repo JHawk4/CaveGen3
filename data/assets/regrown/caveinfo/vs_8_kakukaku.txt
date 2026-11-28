@@ -1,0 +1,64 @@
+# CaveInfo
+{
+	{c000} 4 1 	# ŠK‘w
+	{_eof} 
+}
+1 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 50 	# “GÅ‘å”
+	{f003} 4 0 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 0 	# ƒQ[ƒgÅ‘å”
+	{f014} 4 50 	# ƒLƒƒƒbƒvÅ‘å”
+	{f005} 4 3 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 vs_8_spiral_conc.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 vs_8_light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 none 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 2 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{f017} 4 0 	# ’¾‚Ş•Ç
+	{_eof} 
+}
+# TekiInfo
+{
+	8 	# num
+	Pelplant 100 	# weight
+	0 	# type
+	UjiA 100 	# weight
+	0 	# type
+	KumaKochappy 100 	# weight
+	0 	# type
+	Chappy 40 	# weight
+	1 	# type
+	Pelplant 3 	# weight
+	0 	# type
+	BigFoot 10 	# weight
+	8 	# type
+	$1Egg 50 	# weight
+	1 	# type
+	Wakame_s 6 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	0 	# num
+}
+# GateInfo
+{
+	0 	# num
+}
+# CapInfo
+{
+	1 	# num
+	0 	# captype
+	Egg 11 	# weight
+	1 	# type
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

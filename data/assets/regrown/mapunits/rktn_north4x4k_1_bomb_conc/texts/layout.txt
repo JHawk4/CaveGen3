@@ -1,0 +1,115 @@
+# BaseGen file
+14	# num gens
+# basegenn
+{
+	8 	# type [TekiF Boss]
+	289.4 20.0 -150.9 # Position 
+	60 	# ang
+	0 	# radius
+	1	# min num
+	3	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-123.6 0.0 -243.85 # Position 
+	70 	# ang
+	0 	# radius
+	1	# min num
+	3	# max num
+}
+{
+	4 	# type [Hole or Geyser]
+	-115.0 -10.0 -100.0 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	260.0 30.0 255.0 # Position 
+	60 	# ang
+	0 	# radius
+	1	# min num
+	3	# max num
+}
+{
+	6 	# type [Plant]
+	260.0 30.0 170.0 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	260.0 30.0 85.0 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	259.4 30.0 -3.2 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	260.6 30.0 -84.9 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	209.8 30.0 -79.2 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	310.8 30.0 -79.6 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	73.4 10.0 -259.2 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-280.9 10.355243 142.75 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-14.4 -47.636339 218.95 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	196.0 20.0 -148.5 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}

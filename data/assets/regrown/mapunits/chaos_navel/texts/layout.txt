@@ -1,0 +1,795 @@
+# BaseGen file
+99	# num gens
+# basegenn
+{
+	7 	# type [Start]
+	-29.467677 0.0 -670.410101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	4 	# type [Hole or Geyser]
+	-250.567677 -14.999996 894.739899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	8 	# type [TekiF Boss]
+	777.432323 -145.000061 619.039899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	8 	# type [TekiF Boss]
+	1682.232323 -78.047394 -394.960101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	300	# max num
+}
+{
+	2 	# type [Treasure]
+	-2106.567677 34.999998 -1210.960101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-353.367677 -24.999998 -530.860101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	45	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	251.032323 -24.999999 -321.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-216.567677 -70.0 507.539899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	289.232323 -70.0 220.539899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-2197.367677 35.0 -1109.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	676.332323 -14.459161 -487.460101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-525.267677 -25.233666 -1054.460101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-701.667677 -25.0 -1032.060101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-645.767677 -25.53578 -1166.660101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	2 	# type [Treasure]
+	-1151.967677 -82.5 654.539899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	725.232323 -50.497563 -62.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-735.267677 -69.999916 -80.060101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-589.667677 -69.999922 54.339899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-763.267677 -69.999924 104.739899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-696.267677 -69.999919 21.439899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-1257.267677 -69.999932 -281.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-1308.267677 -69.999922 -165.560101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-1155.767677 -69.999924 -163.660101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-2001.367677 -50.00005 -1005.560101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-1874.967677 -50.00005 -1078.660101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-458.067677 -24.999998 -441.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-841.067677 -50.0 -561.860101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-1273.867677 -82.5 520.639899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-1042.867677 -82.5 500.839899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-1005.467677 -82.5 734.039899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-1390.867677 -82.5 40.739899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-617.967677 -82.5 487.239899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-377.967677 -82.5 727.239899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	188.232323 -115.0 871.989899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-298.967677 -69.999925 125.339899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-1608.767677 -50.000003 -676.060101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-381.167677 -69.999921 237.439899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-256.367677 -69.999923 253.039899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	429.832323 0.0 -861.460101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	382.232323 0.0 -749.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	508.032323 0.0 -766.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-961.767677 -50.0 -655.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-804.967677 -50.0 -708.360101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-860.967677 -50.099067 -422.760101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-768.567677 -50.0 -512.360101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-1516.167677 -50.0 -531.960101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-1504.967677 -50.0 -593.560101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-1700.967677 -50.000025 -789.560101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-1840.967677 -50.000049 -921.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	426.032323 -70.0 268.839899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	437.232323 -70.0 120.439899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	540.832323 -70.0 179.239899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	588.432323 -70.0 64.439899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	257.032323 -77.264718 477.839899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	362.632323 -81.397001 514.639899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	265.032323 -105.197357 577.039899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	361.032323 -111.295097 660.239899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	140.432323 -115.0 803.639899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	162.832323 -115.0 940.839899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	297.232323 -115.0 792.439899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	655.632323 -145.000061 739.239899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	582.832323 -145.000061 579.639899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	679.432323 -145.000061 443.039899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	907.632323 -145.000061 448.039899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	969.232323 -145.000061 582.439899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	935.632323 -145.000061 739.239899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	871.232323 -50.94664 -123.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	857.232323 -50.0 2.839899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	958.032323 -51.573089 -44.760101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-310.167677 -26.008313 -97.660101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-281.567677 -25.311859 -16.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-193.567677 -24.999999 -84.460101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-835.967677 -31.981261 -863.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-756.767677 -44.473919 -788.460101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-1110.967677 -50.884407 -821.460101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-994.367677 -50.0 -744.460101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-963.567677 -50.0 -861.060101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	294.432323 -80.0 -1156.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	260.432323 -80.0 -1241.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-28.567677 -80.0 -1428.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	56.432323 -80.0 -1309.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-25.167677 -80.0 -1248.060101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	256.232323 -68.120476 -1039.360101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	189.032323 -46.591864 -1106.560101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	578.432323 -43.534405 -182.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	571.632323 -31.637614 -308.060101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	704.232323 -39.473774 -294.460101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	673.632323 -25.810131 -403.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-338.967677 -24.999998 -396.860101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	241.032323 -110.427863 689.039899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-1957.767677 -50.00005 -911.260101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	161.432323 -70.0 163.439899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	155.832323 -70.0 289.439899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-127.367677 -70.000008 1239.139899 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-124.167677 -40.000003 -1061.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-8.167677 -40.0 -1093.160101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	2 	# type [Treasure]
+	-531.767677 -80.0 -1516.860101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	70.432323 -25.0 -324.560101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	137.632323 -25.0 -243.360101 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}

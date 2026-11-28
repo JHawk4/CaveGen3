@@ -1,0 +1,235 @@
+# Caveinfo - Made with Drought Ender's Cave Creator
+{
+	{c000} 4 3 	# Floor Count
+	{_eof} 
+}
+3 # FloorInfo
+{
+	{f000} 4 0 	# Floor Start
+	{f001} 4 0 	# Floor End
+	{f002} 4 27 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 1 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 2_units_sara_sara2_toy.txt 	# Units File
+	{f009} -1 vs_6_light.ini 	# Lighting File
+	{f00A} -1 hiroba 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 4 	# Echo Strength
+	{f012} 4 2 	# Music Type
+	{f013} 4 1 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	11 	# num
+	Sokkuri_key 10 	# weight
+	8 	# type
+	Ooinu_s 30 	# weight
+	1 	# type
+	Clover 20 	# weight
+	1 	# type
+	Wakame_s 20 	# weight
+	1 	# type
+	Wakame_l 2 	# weight
+	6 	# type
+	PanHouse 10 	# weight
+	0 	# type
+	PanHouse 10 	# weight
+	0 	# type
+	PanHouse 10 	# weight
+	0 	# type
+	Ooinu_l 80 	# weight
+	5 	# type
+	Egg 10 	# weight
+	0 	# type
+	Egg 10 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	honeylisp_nectar 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	3 	# num
+	0 	# captype
+	RandPom 30 	# weight
+	1 	# type
+	0 	# captype
+	BlackPom 10 	# weight
+	1 	# type
+	0 	# captype
+	WhitePom 20 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 1 	# Floor Start
+	{f001} 4 1 	# Floor End
+	{f002} 4 14 	# Teki Spawns
+	{f003} 4 0 	# Treasure Spawns
+	{f004} 4 10 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 2_MAT_a_m_conc.txt 	# Units File
+	{f009} -1 vs_8_light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	8 	# num
+	Hana_key 10 	# weight
+	1 	# type
+	LeafChappy_flower_blue 20 	# weight
+	1 	# type
+	Hana_leaf_kare 30 	# weight
+	1 	# type
+	Magaret 70 	# weight
+	1 	# type
+	Magaret 50 	# weight
+	5 	# type
+	Clover 5 	# weight
+	6 	# type
+	Zenmai 2 	# weight
+	6 	# type
+	Pelplant 1 	# weight
+	6 	# type
+}
+# Iteminfo
+{
+	0 	# num
+}
+# Gateinfo
+{
+	1 	# num
+	gate 400.00 	# life
+	1 	# weight
+}
+# Capinfo
+{
+	5 	# num
+	0 	# captype
+	RandPom 30 	# weight
+	1 	# type
+	0 	# captype
+	Egg 10 	# weight
+	1 	# type
+	0 	# captype
+	RandPom 10 	# weight
+	1 	# type
+	0 	# captype
+	Egg 10 	# weight
+	1 	# type
+	0 	# captype
+	RandPom 20 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 2 	# Floor Start
+	{f001} 4 2 	# Floor End
+	{f002} 4 30 	# Teki Spawns
+	{f003} 4 3 	# Treasure Spawns
+	{f004} 4 3 	# Gate Spawns
+	{f014} 4 75 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.100000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 rakton_water_conc.txt 	# Units File
+	{f009} -1 key_light_lv0.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	16 	# num
+	Bkabuto_key 10 	# weight
+	8 	# type
+	Bkabuto_bead_h 10 	# weight
+	8 	# type
+	Ptank_j_block_white 30 	# weight
+	1 	# type
+	Tank_dia_c_green 20 	# weight
+	1 	# type
+	FireChappy_cookie_u_l 10 	# weight
+	0 	# type
+	Fuefuki_whistle 10 	# weight
+	0 	# type
+	Sarai_dia_b_red 10 	# weight
+	0 	# type
+	Sarai_dia_b_red 10 	# weight
+	0 	# type
+	Hiba 60 	# weight
+	0 	# type
+	GasHiba 30 	# weight
+	5 	# type
+	ElecHiba 30 	# weight
+	5 	# type
+	KareOoinu_s 7 	# weight
+	6 	# type
+	Tukushi 7 	# weight
+	6 	# type
+	Hiba 30 	# weight
+	5 	# type
+	Pelplant 1 	# weight
+	6 	# type
+	Hiba 40 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	fue_b 10 	# weight
+}
+# Gateinfo
+{
+	1 	# num
+	gate 750.00 	# life
+	1 	# weight
+}
+# Capinfo
+{
+	4 	# num
+	0 	# captype
+	RandPom 10 	# weight
+	1 	# type
+	0 	# captype
+	Egg 10 	# weight
+	0 	# type
+	0 	# captype
+	RandPom 10 	# weight
+	1 	# type
+	0 	# captype
+	Egg 10 	# weight
+	1 	# type
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

@@ -64,8 +64,8 @@ Pick one of these:
   ```
 
   `apply_xdelta.py` checks every window's checksum, so a wrong source ISO stops with an error.
-  Piki 2 and Hallow's Haunt were added this way, from their patches applied to the retail USA
-  disc. The importer also reads two archive quirks
+  Piki 2, Hallow's Haunt and Pikmin 2: Regrown were added this way, from their patches applied
+  to the retail USA disc. The importer also reads two archive quirks
   Hallow's Haunt has and wszst doesn't: Yay0 compression, and RARC headers that claim more
   bytes than the data holds.
 

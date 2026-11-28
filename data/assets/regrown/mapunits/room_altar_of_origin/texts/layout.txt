@@ -1,0 +1,99 @@
+# BaseGen file
+12	# num gens
+# basegenn
+{
+	7 	# type [Start]
+	882.341667 541.67 973.240433 # Position 
+	-60 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-584.358333 0.069656 171.190433 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	304	# max num
+}
+{
+	6 	# type [Plant]
+	-613.958333 3.950735 95.990433 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-521.158333 -6.694476 -146.409567 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	321	# max num
+}
+{
+	6 	# type [Plant]
+	-239.158333 -28.105831 -79.009567 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	92	# max num
+}
+{
+	6 	# type [Plant]
+	-487.758333 -8.326021 287.090433 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	156	# max num
+}
+{
+	6 	# type [Plant]
+	-572.358333 10.679939 -373.959567 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	41	# max num
+}
+{
+	6 	# type [Plant]
+	-327.0 10.679941 -344.7 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	165	# max num
+}
+{
+	6 	# type [Plant]
+	-362.758333 10.679941 -231.209567 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	154	# max num
+}
+{
+	4 	# type [Hole or Geyser]
+	-612.358333 -3.43549 2.390433 # Position 
+	90 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-426.158333 10.679938 -454.209567 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	8 	# type [TekiF Boss]
+	-426.758333 -4.320087 -1411.109567 # Position 
+	0 	# ang
+	0 	# radius
+	1	# min num
+	1	# max num
+}

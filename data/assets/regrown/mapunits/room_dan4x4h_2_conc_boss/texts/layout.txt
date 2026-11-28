@@ -1,0 +1,67 @@
+# BaseGen file
+8	# num gens
+# basegenn
+{
+	7 	# type [Start]
+	-135.0 40.0 0.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	4 	# type [Hole or Geyser]
+	68.9 0.0 107.25 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	270.0 0.0 135.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	255.0 0.0 -70.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-205.0 40.0 -100.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	80.0 0.0 -280.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	50.0 0.0 15.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-100.0 40.0 155.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}

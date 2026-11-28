@@ -1,0 +1,420 @@
+# Caveinfo - Made with Drought Ender's Cave Creator
+{
+	{c000} 4 7 	# Floor Count
+	{_eof} 
+}
+7 # FloorInfo
+{
+	{f000} 4 0 	# Floor Start
+	{f001} 4 0 	# Floor End
+	{f002} 4 18 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 2_MAT_sak2_nor1_tsuchi.txt 	# Units File
+	{f009} -1 normal_light_lv1.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	6 	# num
+	Kochappy 40 	# weight
+	1 	# type
+	Hiba 20 	# weight
+	0 	# type
+	Hiba 20 	# weight
+	0 	# type
+	Hiba 20 	# weight
+	0 	# type
+	HikariKinoko 6 	# weight
+	6 	# type
+	$4FireOtakara 20 	# weight
+	5 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	diamond_blue_l 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 1 	# Floor Start
+	{f001} 4 1 	# Floor End
+	{f002} 4 8 	# Teki Spawns
+	{f003} 4 0 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 3_MAT_cnt2_nor3_uzu1_tsuchi.txt 	# Units File
+	{f009} -1 normal_light_lv0.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	Chappy_diamond_green_l 10 	# weight
+	1 	# type
+	Kochappy 41 	# weight
+	0 	# type
+	WhitePom 10 	# weight
+	8 	# type
+}
+# Iteminfo
+{
+	0 	# num
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	2 	# num
+	0 	# captype
+	RedPom 10 	# weight
+	1 	# type
+	0 	# captype
+	Chappy 10 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 2 	# Floor Start
+	{f001} 4 2 	# Floor End
+	{f002} 4 16 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 50 	# Dead End Percent
+	{f005} 4 6 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 2_MAT_hit4_nor2_tsuchi.txt 	# Units File
+	{f009} -1 forest_3_light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	6 	# num
+	BlueKochappy 20 	# weight
+	1 	# type
+	BlueKochappy 20 	# weight
+	0 	# type
+	$1Egg 10 	# weight
+	0 	# type
+	$1Bomb 31 	# weight
+	1 	# type
+	$1Egg 11 	# weight
+	1 	# type
+	BlueKochappy 20 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	dia_a_green 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	2 	# num
+	0 	# captype
+	KareOoinu_s 10 	# weight
+	1 	# type
+	0 	# captype
+	$1Bomb 30 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 3 	# Floor Start
+	{f001} 4 3 	# Floor End
+	{f002} 4 16 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 50 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 2_MAT_mid1_nor2_tsuchi.txt 	# Units File
+	{f009} -1 normal_light_lv0.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	8 	# num
+	BlueChappy 20 	# weight
+	1 	# type
+	Hanachirashi 10 	# weight
+	1 	# type
+	LeafChappy 10 	# weight
+	1 	# type
+	BlueKochappy 20 	# weight
+	0 	# type
+	BlueKochappy 20 	# weight
+	0 	# type
+	BlueKochappy 10 	# weight
+	0 	# type
+	WhitePom 10 	# weight
+	8 	# type
+	HikariKinoko 6 	# weight
+	6 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	makigai 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	1 	# num
+	0 	# captype
+	Egg 10 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 4 	# Floor Start
+	{f001} 4 4 	# Floor End
+	{f002} 4 16 	# Teki Spawns
+	{f003} 4 0 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 80 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 3_MAT_hit2_blk1_nor3_tsuchi.txt 	# Units File
+	{f009} -1 normal_light_lv3.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	8 	# num
+	Wealthy_kouseki_suisyou 10 	# weight
+	1 	# type
+	$1MaroFrog_wadou_kaichin 10 	# weight
+	1 	# type
+	ElecBug 30 	# weight
+	0 	# type
+	KumaKochappy 20 	# weight
+	0 	# type
+	ElecBug 20 	# weight
+	0 	# type
+	KumaKochappy 10 	# weight
+	1 	# type
+	ElecHiba 20 	# weight
+	5 	# type
+	HikariKinoko 4 	# weight
+	6 	# type
+}
+# Iteminfo
+{
+	0 	# num
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	3 	# num
+	0 	# captype
+	BlackPom 10 	# weight
+	1 	# type
+	0 	# captype
+	HikariKinoko 20 	# weight
+	1 	# type
+	0 	# captype
+	Qurione 30 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 5 	# Floor Start
+	{f001} 4 5 	# Floor End
+	{f002} 4 16 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 80 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.100000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 2_MAT_cent_mid2_tsuchi.txt 	# Units File
+	{f009} -1 normal_light_lv3.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	8 	# num
+	KumaChappy_diamond_red_l 10 	# weight
+	1 	# type
+	Hiba 20 	# weight
+	1 	# type
+	FireOtakara 20 	# weight
+	1 	# type
+	FireOtakara 10 	# weight
+	0 	# type
+	SleepyBulbear 10 	# weight
+	0 	# type
+	KumaKochappy 30 	# weight
+	0 	# type
+	KumaKochappy 20 	# weight
+	0 	# type
+	Hiba 30 	# weight
+	5 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	saru_head 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	8 	# num
+	0 	# captype
+	RedPom 10 	# weight
+	1 	# type
+	0 	# captype
+	BlackPom 10 	# weight
+	1 	# type
+	0 	# captype
+	$1RedPom 10 	# weight
+	1 	# type
+	0 	# captype
+	TamagoMushi 10 	# weight
+	1 	# type
+	0 	# captype
+	$1Bomb 10 	# weight
+	1 	# type
+	0 	# captype
+	Egg 10 	# weight
+	1 	# type
+	0 	# captype
+	$1Bomb 10 	# weight
+	1 	# type
+	0 	# captype
+	Egg 10 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 6 	# Floor Start
+	{f001} 4 6 	# Floor End
+	{f002} 4 13 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 1 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 1 	# Place Geyser
+	{f008} -1 2_MAT_kingA_kingB_tsuchi.txt 	# Units File
+	{f009} -1 king_light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 1 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	KingChappy_suit_fire 10 	# weight
+	1 	# type
+	Hiba 99 	# weight
+	8 	# type
+	Zenmai 7 	# weight
+	6 	# type
+	KareOoinu_s 8 	# weight
+	6 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	haniwa 10 	# weight
+}
+# Gateinfo
+{
+	1 	# num
+	gate 4000.00 	# life
+	1 	# weight
+}
+# Capinfo
+{
+	0 	# num
+}
+ÿÿÿÿ

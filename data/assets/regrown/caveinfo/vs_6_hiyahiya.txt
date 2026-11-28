@@ -1,0 +1,69 @@
+# CaveInfo
+{
+	{c000} 4 1 	# ŠK‘w
+	{_eof} 
+}
+1 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 35 	# “GÅ‘å”
+	{f003} 4 0 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 0 	# ƒQ[ƒgÅ‘å”
+	{f014} 4 50 	# ƒLƒƒƒbƒvÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.100000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 vs_6_nobo_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 vs_6_light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 build 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{f017} 4 0 	# ’¾‚Ş•Ç
+	{_eof} 
+}
+# TekiInfo
+{
+	9 	# num
+	Pelplant 60 	# weight
+	0 	# type
+	Pelplant 3 	# weight
+	1 	# type
+	Egg 20 	# weight
+	1 	# type
+	Kochappy 40 	# weight
+	1 	# type
+	UjiA 2 	# weight
+	0 	# type
+	Egg 20 	# weight
+	1 	# type
+	FminiHoudai 20 	# weight
+	8 	# type
+	Kochappy 60 	# weight
+	5 	# type
+	Qurione 40 	# weight
+	5 	# type
+}
+# ItemInfo
+{
+	0 	# num
+}
+# GateInfo
+{
+	0 	# num
+}
+# CapInfo
+{
+	2 	# num
+	0 	# captype
+	Qurione 21 	# weight
+	1 	# type
+	0 	# captype
+	Egg 21 	# weight
+	1 	# type
+}
+ÿÿ

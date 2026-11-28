@@ -1,0 +1,243 @@
+# BaseGen file
+30	# num gens
+# basegenn
+{
+	7 	# type [Start]
+	-606.2 890.455505 149.6 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	4 	# type [Hole or Geyser]
+	-926.6 -10.348955 -454.05 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	5 	# type [Joint]
+	838.2 355.64176 -272.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	5 	# type [Joint]
+	-40.2 46.487699 -587.2 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	5 	# type [Joint]
+	-827.4 -20.483003 -236.8 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	63.0 92.671639 -210.2 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-679.2 890.455431 78.8 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-480.4 890.455425 109.6 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-348.8 -20.483277 -52.8 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-214.4 -20.483408 -327.2 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-676.4 -14.951343 -366.4 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-584.0 -8.129151 -568.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	169.2 54.667091 -596.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	659.2 348.002318 -122.8 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	754.4 348.002264 -464.4 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-26.8 49.48734 -153.6 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	90.8 49.908828 -349.6 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	1089.2 539.071994 148.1 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	1355.4 539.071832 651.9 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	959.1 579.436742 519.3 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	428.9 147.827863 -589.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	8 	# type [TekiF Boss]
+	303.4 92.125581 -311.85 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-599.2 -20.483372 -193.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-352.8 -20.483276 -220.7 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-471.2 -10.816713 -390.3 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-152.8 -20.483275 -457.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	1252.0 539.072021 314.6 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	671.4 591.711966 425.1 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	1129.0 400.628129 -286.9 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	634.6 248.127867 -626.1 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
