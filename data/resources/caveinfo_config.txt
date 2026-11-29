@@ -462,3 +462,33 @@ bikminpc,   Cave of Pain,          true,  ch_MAT_flier.txt,                 CH27
 bikminpc,   Bully Den,             true,  ch_MIYA_trap.txt,                 CH28, BD
 bikminpc,   Sniper Room,           true,  ch_MUKI_bombing.txt,              CH29, SR, snr
 bikminpc,   Emperor's Realm,       true,  ch_MUKI_king.txt,                 CH30, ER
+futility,   Quiet Chamber,             true,  01distract.txt,                   CH1, QC
+futility,   Bomb Factory,              true,  02distract.txt,                   CH2, BF
+futility,   Crystal Den,               true,  03distract.txt,                   CH3, CrD
+futility,   Shivering Cavern,          true,  05distract.txt,                   CH4, ShC
+futility,   Soaring Cliffs,            true,  04distract.txt,                   CH5, SoC
+futility,   Frigid Lake,               true,  06distract.txt,                   CH6, FL
+futility,   Grubdog Grove,             true,  07distract.txt,                   CH7, GG
+futility,   Treacherous Toybox,        true,  08distract.txt,                   CH8, TT
+futility,   Misty Plains,              true,  09distract.txt,                   CH9, MP
+futility,   Explosion Testing Facility, true,  10distract.txt,                   CH10, ETF
+futility,   Seaside Jamboree,          true,  11distract.txt,                   CH11, SJ
+futility,   Flower Garden,             true,  12distract.txt,                   CH12, FG
+futility,   Flora Basin,               true,  13distract.txt,                   CH13, FB
+futility,   Glittering Haven,          true,  14distract.txt,                   CH14, GH
+futility,   Charred Valley,            true,  15distract.txt,                   CH15, CV
+futility,   Voltaic Maze,              true,  16distract.txt,                   CH16, VM
+futility,   Leaf Thicket,              true,  17distract.txt,                   CH17, LT
+futility,   Bread Kitchen,             true,  18distract.txt,                   CH18, BK
+futility,   Controllatorium,           true,  19distract.txt,                   CH19, Ctl
+futility,   Spider Enclave,            true,  20distract.txt,                   CH20, SE
+futility,   Flight Range,              true,  21distract.txt,                   CH21, FR
+futility,   Marble Temple,             true,  22distract.txt,                   CH22, MT
+futility,   Castle Dungeon,            true,  23distract.txt,                   CH23, CaD
+futility,   Vast Archipelago,          true,  24distract.txt,                   CH24, VA
+futility,   Origami Kingdom,           true,  25distract.txt,                   CH25, OK
+futility,   Abandoned Spire,           true,  26distract.txt,                   CH26, AS
+futility,   Enchanted Woods,           true,  27distract.txt,                   CH27, EW
+futility,   Stellar Gauntlet,          true,  28distract.txt,                   CH28, SG
+futility,   Amalgamation Laboratory,   true,  29distract.txt,                   CH29, AL
+futility,   Celestial Stash,           true,  30distract.txt,                   CH30, CS

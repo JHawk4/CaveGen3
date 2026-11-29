@@ -199,10 +199,17 @@ pub(crate) fn parse_cave(cfg: &CaveConfig, data: &GameData, variant: Variant) ->
     // - Paranormal Nexus floor 4 has no ItemInfo. The game reads its GateInfo as the items and
     //   its CapInfo as the gates (both are empty there), then reads the cap count from the next
     //   floor's first tag, which isn't a number; take it as no caps.
+    // FloorInfo::read only reads a CapInfo when the floor's version ({f015}, 0 when missing) is
+    // at least 1, so an old-format last floor can end the file after its GateInfo (Trials of
+    // Futility's Celestial Stash). It has no caps.
     let floors = &all[1.min(all.len())..];
     let is_floor_info = |s: &Section| s.lines.iter().any(|l| l.tag.is_some_and(|t| t.eq_ignore_ascii_case("{f000}")));
     let starts: Vec<usize> = (0..floors.len()).filter(|&i| is_floor_info(&floors[i])).collect();
-    if starts.first() != Some(&0) || starts.windows(2).any(|w| w[1] - w[0] < 4) || starts.last().is_some_and(|&i| i + 5 > floors.len()) {
+    let sections_needed = |i: usize| if floors[i].tag::<i32>("{f015}").unwrap_or(0) >= 1 { 5 } else { 4 };
+    if starts.first() != Some(&0)
+        || starts.windows(2).any(|w| w[1] - w[0] < 4)
+        || starts.last().is_some_and(|&i| i + sections_needed(i) > floors.len())
+    {
         return Err(Error::new(format!("{path}: expected 5 sections per floor, found {}", floors.len())));
     }
     let empty = Section { lines: vec![Line { tag: None, items: vec!["0"] }] };
@@ -237,7 +244,8 @@ fn parse_floor(cfg: &CaveConfig, data: &GameData, chunk: &[Section], variant: Va
         max_gates: header.tag("{f004}")?,
         num_rooms: header.tag("{f005}")?,
         corridor_probability: header.tag("{f006}")?,
-        cap_probability: header.tag::<f32>("{f014}")? / 100.0,
+        // Old-format floors have no {f014}; the game's default is 0.
+        cap_probability: header.tag::<f32>("{f014}").unwrap_or(0.0) / 100.0,
         has_geyser: header.tag::<u32>("{f007}")? > 0,
         exit_plugged: header.tag::<u32>("{f010}")? > 0,
         cave_units: expand_rotations(sort_cave_units(units)),

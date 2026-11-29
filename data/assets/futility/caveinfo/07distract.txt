@@ -1,0 +1,77 @@
+# CaveInfo
+{
+	{c000} 4 1 	# 階層
+	{_eof} 
+}
+1 # FloorInfo
+{
+	{f000} 4 0 	# 階はじめ
+	{f001} 4 0 	# 階おわり
+	{f002} 4 30 	# 敵最大数
+	{f003} 4 8 	# アイテム最大数
+	{f004} 4 0 	# ゲート最大数
+	{f014} 4 100 	# キャップ最大数
+	{f005} 4 2 	# ルーム数
+	{f006} 4 0.000000 	# ルートの割合
+	{f007} 4 1 	# 帰還噴水(1=あり)
+	{f008} -1 distract07.txt 	# 使用ユニット
+	{f009} -1 07.ini 	# 使用ライト
+	{f00A} -1 forest 	# VRBOX
+	{f010} 4 0 	# 階段を壊す岩で隠す(0=オフ 1=オン)
+	{f011} 4 4 	# α属性
+	{f012} 4 0 	# β属性
+	{f013} 4 1 	# 隠し床
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{_eof} 
+}
+# TekiInfo
+{
+	13 	# num
+	FireChappy_key 10	# weight
+	8	# type
+	Chappy 10 	# weight
+	0 	# type
+	Chappy 10 	# weight
+	0 	# type
+	Bluechappy 10 	# weight
+	1 	# type
+	Yellowchappy 10 	# weight
+	0 	# type
+	Yellowchappy 10 	# weight
+	0 	# type
+	Sokkuri 40 	# weight
+	1 	# type
+	Kochappy 20 	# weight
+	1 	# type
+	Yellowkochappy 20 	# weight
+	1 	# type
+	Bluekochappy 20 	# weight
+	1 	# type
+	Clover 13 	# weight
+	6 	# type
+	Ooinu_l 10 	# weight
+	6 	# type
+	Ooinu_s 15 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	8 	# num
+	momiji_normal 10 	# weight
+	donguri 10 	# weight
+	donguri_l 10 	# weight
+	donutswhite_s 10 	# weight
+	dia_a_green 10 	# weight
+	bane_yellow 10 	# weight
+	flower_blue 10 	# weight
+	matu_bokkuri 10 	# weight
+}
+# GateInfo
+{
+	0 	# num
+}
+# CapInfo
+{
+	0 	# num
+}

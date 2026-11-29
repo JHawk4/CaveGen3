@@ -120,8 +120,9 @@ fn parsing_matches_caveripper() {
     // Caveripper also can't read these Piki 2 and Hallow's Haunt caves, whose files have quirks the
     // game reads through: spawn points missing a `{` (room_uzu1_1_tsuchi, BLACK_VOID), a section
     // missing its `}`, a floor with no ItemInfo or a second CapInfo, "3-20.05" for a number
-    // (Seantreenew) and a waterbox.txt with no braces (SecretCave3). parse.rs says how CaveGen3
-    // reads each; they aren't in CaveGen.
+    // (Seantreenew) and a waterbox.txt with no braces (SecretCave3), nor Trials of Futility's
+    // Celestial Stash, an old-format floor with no CapInfo. parse.rs says how CaveGen3 reads each;
+    // they aren't in CaveGen.
     let skip = |c: &cavegen3::data::CaveConfig| {
         (c.game == "torture" && c.full_name == "Bulblax Kingdom")
             || (c.game == "newyear" && (c.full_name == "Elemental River" || c.full_name == "Season Den"))
@@ -129,6 +130,7 @@ fn parsing_matches_caveripper() {
             || (c.game.starts_with("hallowshaunt")
                 && ["Creeping Hollow", "Terrifying Treetops", "Ghoulish Boneyard", "Paranormal Nexus", "Rotwood Labyrinth"]
                     .contains(&c.full_name.as_str()))
+            || (c.game == "futility" && c.full_name == "Celestial Stash")
     };
     for cfg in data.caves().iter().filter(|c| data.has_game(&c.game) && !skip(c)) {
         let ours = data.floors(cfg).unwrap_or_else(|e| panic!("{e}"));
