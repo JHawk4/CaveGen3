@@ -245,6 +245,8 @@ body.embed .controls { padding: 8px; gap: 8px; }
   align-items: start;
 }
 .advanced-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.advanced-actions { display: flex; justify-content: flex-end; margin-top: 12px; }
+.advanced .advanced-actions button { cursor: pointer; }
 .advanced fieldset {
   border: 1px solid var(--border);
   border-radius: 6px;
