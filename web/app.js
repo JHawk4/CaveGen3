@@ -19,6 +19,7 @@ const STRINGS = {
     zoom: "Zoom",
     fit: "Fit",
     copyLink: "Copy link",
+    clearOptions: "Reset all options",
     saveImage: "Save image",
     storyMode: "Story mode",
     challengeMode: "Challenge mode",
@@ -184,6 +185,7 @@ const STRINGS = {
       viewLouie: "Show only what's on screen when you land as Louie without pressing L: the camera faces the same way on every floor. Turned as on screen",
       viewComedown: "Show only what's on screen as the pod comes down, while the sublevel's name is up, turned as on screen",
       water: "Shade the water",
+      clearOptions: "Set every option here back to its default, including the judge and the seed search",
       screen: "The game's screen setting, for the landing and comedown views. A 16:9 screen shows more to the sides",
       seedStep: "±1, or the seed before/after it in the game's RNG (CaveGen's -consecutiveSeeds)",
       platform:
@@ -306,6 +308,7 @@ const STRINGS = {
     zoom: "表示",
     fit: "全体",
     copyLink: "リンクをコピー",
+    clearOptions: "すべて初期設定に戻す",
     saveImage: "画像を保存",
     storyMode: "ストーリーモード",
     challengeMode: "チャレンジモード",
@@ -472,6 +475,7 @@ const STRINGS = {
       viewLouie: "ルーイーでLボタンを押さずに着地したときに画面に映る範囲だけを、画面と同じ向きで表示します。カメラはどの階でも同じ向きです",
       viewComedown: "ポッドが降りてくる間（階層名が表示されている間）に画面に映る範囲だけを、画面と同じ向きで表示します",
       water: "水の部分に色をつけます",
+      clearOptions: "ここのオプションを、評価とシード検索も含めてすべて初期設定に戻します",
       screen: "ゲームの画面設定（着地時と降下中の範囲用）。16:9のほうが左右が広く映ります",
       seedStep: "±1、またはゲームの乱数で前後のシード（CaveGenの -consecutiveSeeds）",
       platform:
@@ -881,14 +885,6 @@ function landingCorners(ship, camera) {
   return placeCorners(qx, qz, heading, shapeCorners(landingShape()));
 }
 
-/** Sets or removes a `name=1` flag in the page's URL, without reloading. */
-function setUrlFlag(name, on) {
-  const p = new URLSearchParams(location.search);
-  if (on) p.set(name, "1");
-  else p.delete(name);
-  history.replaceState(null, "", `?${p.toString()}`);
-}
-
 /** The view drawn alone ("pod", "olimar", "louie" or "comedown"), or null. */
 function chosenView() {
   return VIEWS.find((v) => $(`view-${v}`)?.checked) ?? null;
@@ -1227,8 +1223,6 @@ function objectLabel(o) {
 
 // Map options. `details` ones need the generator's extra layout data.
 // `section` is the Advanced options box each goes in.
-// Map options kept in the link (as key=1) as well as in the saved settings.
-const URL_OPTIONS = ["comedownVisible", "holeOdds"];
 const MAP_OPTIONS = [
   { key: "treasures", on: true, section: "objects" },
   { key: "hideBuried", section: "objects" },
@@ -2265,7 +2259,7 @@ function updateUrl(cave, floor, seed) {
   p.set("seed", formatSeed(seed));
   if (typeof seed === "bigint") p.set("rng", "switch");
   else p.delete("rng");
-  history.replaceState(null, "", `?${p.toString()}`);
+  syncUrl(p);
 }
 
 /** Selects the cave and floor named by a "game:short-floor" (or any "SCx6"-style) string. */
@@ -2302,6 +2296,7 @@ function buildAdvanced() {
     box.append(el("label", { class: "check", "data-i18n-tip-opt": key }, input, el("span", { "data-i18n-opt": key })));
   }
   fillJudges();
+  captureDefaults();
   // Saved choices (map options and judge) from last time.
   try {
     const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY) || "{}");
@@ -2342,6 +2337,114 @@ function saveSettings() {
   } catch {
     // Not saved; the choices still apply to this page.
   }
+}
+
+// ---- Options in the link ----
+
+/** Sets or removes a `name=1` flag in the page's URL, without reloading (the aggregator's). */
+function setUrlFlag(name, on) {
+  const p = new URLSearchParams(location.search);
+  if (on) p.set(name, "1");
+  else p.delete(name);
+  history.replaceState(null, "", `?${p.toString()}`);
+}
+
+// Every Advanced option that isn't at its default is kept in the link, so a shared link shows the
+// same view, and default links stay short. Map options are `key=1` (or `key=0` for ones that are
+// on by default); the view is `view=pod` and the game version `rng=switch`. README.md lists them.
+const URL_CONTROLS = [
+  { id: "water", param: "water" },
+  ...MAP_OPTIONS.map(({ key }) => ({ id: `opt-${key}`, param: key })),
+  { id: "screen-shape", param: "screen" },
+  { id: "seed-step", param: "step" },
+  { id: "judge", param: "judge", none: "none" },
+  { id: "search-count", param: "tests" },
+  { id: "search-mode", param: "searchMode" },
+  { id: "search-keep", param: "keep" },
+  { id: "query", param: "query" },
+  { id: "count-what", param: "count" },
+];
+// Parameters this page writes; "landing" and "comedown" are old names for view=pod.
+const URL_PARAMS = new Set(["sublevel", "seed", "rng", "view", "landing", "comedown", ...URL_CONTROLS.map((c) => c.param)]);
+const optionDefaults = {}; // control id → its value before saved settings or a link change it
+
+function controlValue(input) {
+  return input.type === "checkbox" ? input.checked : input.value;
+}
+
+function setControl(input, value) {
+  if (input.type === "checkbox") input.checked = value;
+  else input.value = value;
+}
+
+/** The control value a link's `text` stands for, or null if it isn't a valid one. */
+function valueFromParam(control, input, text) {
+  if (input.type === "checkbox") return text === "1" ? true : text === "0" ? false : null;
+  if (input.tagName === "SELECT") {
+    if (control.none && text === control.none) return "";
+    return text && [...input.options].some((o) => o.value === text) ? text : null;
+  }
+  if (input.type === "number") {
+    const n = Number(text);
+    return /^\d+$/.test(text) && n >= Number(input.min) && n <= Number(input.max) ? String(n) : null;
+  }
+  return text;
+}
+
+function paramFromValue(control, value) {
+  if (typeof value === "boolean") return value ? "1" : "0";
+  return control.none && value === "" ? control.none : value;
+}
+
+function captureDefaults() {
+  for (const { id } of URL_CONTROLS) optionDefaults[id] = controlValue($(id));
+}
+
+/** Puts every Advanced option back to its default. */
+function resetOptions() {
+  for (const { id } of URL_CONTROLS) setControl($(id), optionDefaults[id]);
+  for (const v of VIEWS) $(`view-${v}`).checked = false;
+  $("platform").value = "gc";
+}
+
+/** Whether a link names any option (rather than being the bare page, or only ?lang=). */
+function linkHasOptions(p) {
+  return [...p.keys()].some((k) => URL_PARAMS.has(k));
+}
+
+/**
+ * Sets the Advanced options from a link: what it names, and the default for what it leaves out,
+ * so the link shows what its sender saw whatever this browser saved. Invalid values are defaults.
+ */
+function applyLinkOptions(p) {
+  resetOptions();
+  for (const control of URL_CONTROLS) {
+    if (!p.has(control.param)) continue;
+    const input = $(control.id);
+    const value = valueFromParam(control, input, p.get(control.param));
+    if (value !== null) setControl(input, value);
+  }
+  // "landing=1" and "comedown=1" are old links to the pod view.
+  const view = VIEWS.includes(p.get("view")) ? p.get("view") : p.get("landing") === "1" || p.get("comedown") === "1" ? "pod" : null;
+  if (view) $(`view-${view}`).checked = true;
+  $("platform").value = p.get("rng") === "switch" ? "switch" : "gc";
+}
+
+/**
+ * Rewrites the page's link from the options, without reloading: the sublevel and seed from
+ * `base`, then each option that isn't its default, then anything else `base` has (lang, embed).
+ */
+function syncUrl(base = new URLSearchParams(location.search)) {
+  const p = new URLSearchParams();
+  for (const k of ["sublevel", "seed", "rng"]) if (base.has(k)) p.set(k, base.get(k));
+  if (chosenView()) p.set("view", chosenView());
+  for (const control of URL_CONTROLS) {
+    const value = controlValue($(control.id));
+    if (value !== optionDefaults[control.id]) p.set(control.param, paramFromValue(control, value));
+  }
+  for (const [k, v] of base) if (!URL_PARAMS.has(k)) p.append(k, v);
+  const text = p.toString();
+  history.replaceState(null, "", text ? `?${text}` : location.pathname);
 }
 
 function fillJudges() {
@@ -2847,23 +2950,12 @@ async function init() {
   }
 
   selectStart();
-  // A link's generator wins over the saved one: ?rng=switch, or none for GameCube/Wii.
-  if (params.has("seed")) $("platform").value = params.get("rng") === "switch" ? "switch" : "gc";
+  // A link's options win over the saved ones; the bare page (or only ?lang=) uses the saved ones.
+  if (linkHasOptions(params)) applyLinkOptions(params);
   setSeedInput();
   const seed = params.get("seed") && parseSeed(params.get("seed"));
-  // "comedown=1" is the old name.
-  // "landing=1" and "comedown=1" are old links to the pod view.
-  const viewParam = VIEWS.includes(params.get("view")) ? params.get("view") : params.get("landing") === "1" || params.get("comedown") === "1" ? "pod" : null;
-  if (viewParam) for (const v of VIEWS) $(`view-${v}`).checked = v === viewParam;
-  // The comedown-visible filter and hole odds are kept in the link, so a shared link shows the same.
-  for (const key of URL_OPTIONS) {
-    if (params.has(key)) $(`opt-${key}`).checked = params.get(key) === "1";
-    setUrlFlag(key, $(`opt-${key}`).checked);
-  }
-  // "judge=judge2" picks the judge for this link (over the saved one); "judge=none" turns it off.
-  const judgeParam = params.get("judge");
-  if (judgeParam === "none" || JUDGES.includes(judgeParam)) $("judge").value = judgeParam === "none" ? "" : judgeParam;
   $("seed").value = formatSeed(seed ?? randomSeed());
+  syncUrl();
 
   $("game").addEventListener("change", () => {
     fillCaves($("game").value);
@@ -2888,20 +2980,30 @@ async function init() {
     $("seed").value = formatSeed($("seed-step").value === "g" ? rngStep(s, d) : next);
     run();
   };
-  $("seed-step").addEventListener("change", saveSettings);
-  $("platform").addEventListener("change", () => {
-    // Keep the seed where it makes sense (Switch takes it as is, GameCube/Wii its low 8 digits).
+  $("seed-step").addEventListener("change", () => {
+    saveSettings();
+    syncUrl();
+  });
+  // After the game version changes, keeps the seed where it makes sense (Switch takes it as is,
+  // GameCube/Wii its low 8 digits).
+  const platformChanged = () => {
     const text = $("seed").value.trim().replace(/^0x/i, "");
     const old = /^[0-9a-f]{1,16}$/i.test(text) ? BigInt(`0x${text}`) : null;
     setSeedInput();
     $("seed").value = formatSeed(old === null ? randomSeed() : convertSeed(old));
+  };
+  $("platform").addEventListener("change", () => {
+    platformChanged();
     stopSearch(true);
     saveSettings();
     run();
   });
   $("prev").addEventListener("click", () => step(-1));
   $("next").addEventListener("click", () => step(1));
-  $("water").addEventListener("change", () => current && render(current.layout));
+  $("water").addEventListener("change", () => {
+    syncUrl();
+    if (current) render(current.layout);
+  });
   const redraw = (refit = false) => current && render(current.layout, refit);
   mainViewer = createViewer($("map-scroll"), $("map"), {
     size: () => {
@@ -2923,24 +3025,20 @@ async function init() {
     $(`view-${v}`).addEventListener("change", () => {
       if ($(`view-${v}`).checked) for (const other of VIEWS) if (other !== v) $(`view-${other}`).checked = false;
       saveSettings();
-      const p = new URLSearchParams(location.search);
-      p.delete("comedown");
-      p.delete("landing");
-      p.delete("view");
-      if (chosenView()) p.set("view", chosenView());
-      history.replaceState(null, "", `?${p.toString()}`);
+      syncUrl();
       redraw(true);
     });
   }
   $("screen-shape").addEventListener("change", () => {
     saveSettings();
+    syncUrl();
     // The landing view and the outlines change size with the screen.
     redraw(true);
   });
   for (const { key, details } of MAP_OPTIONS) {
     $(`opt-${key}`).addEventListener("change", () => {
       saveSettings();
-      if (URL_OPTIONS.includes(key)) setUrlFlag(key, $(`opt-${key}`).checked);
+      syncUrl();
       if (!current) return;
       // Turning on an option that needs the extra layout data generates the layout again.
       if (details && !current.layout.spawnpoints && $(`opt-${key}`).checked) run();
@@ -2950,13 +3048,21 @@ async function init() {
   }
   $("judge").addEventListener("change", () => {
     saveSettings();
-    // A link that named the judge follows the menu, so reloading or sharing it keeps the choice.
-    const p = new URLSearchParams(location.search);
-    if (p.has("judge")) {
-      p.set("judge", $("judge").value || "none");
-      history.replaceState(null, "", `?${p.toString()}`);
-    }
+    syncUrl();
     run();
+  });
+  // The seed search's fields are kept in the link too, so a shared link can run the same search.
+  for (const id of ["search-count", "search-mode", "search-keep", "query", "count-what"]) $(id).addEventListener("input", () => syncUrl());
+  $("clear-options").addEventListener("click", async () => {
+    const wasSwitch = $("platform").value === "switch";
+    resetOptions();
+    if (wasSwitch) platformChanged();
+    stopSearch(true);
+    saveSettings();
+    $("tooltip").hidden = true;
+    // The view and outlines change the map's size, so fit it again.
+    await run();
+    redraw(true);
   });
   $("advanced").addEventListener("toggle", saveSettings);
   $("search-go").addEventListener("click", startSearch);

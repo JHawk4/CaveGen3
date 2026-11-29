@@ -59,15 +59,17 @@ command line's search, stats and count, are GameCube only for now.
 
 The page at https://jhawk4.github.io/CaveGen3/ runs the generator in the browser (compiled
 to WebAssembly). Pick a sublevel and a seed, and it draws the layout with its treasures, teki
-and gates. Links keep the sublevel and seed: `?sublevel=pikmin2:SCx-6&seed=1234ABCD`.
-A link can also pick the judge, over the one saved from last time: `&judge=judge2` (any name in
-the judge menu, or `judge=none`).
+and gates. The address bar (and **Copy link**) keeps the sublevel, the seed and every option
+that isn't at its default, so a shared link shows the same view: `?sublevel=pikmin2:SCx-6&seed=1234ABCD`,
+plus parameters like `&judge=judge2&holeOdds=1`. See [Links](#links) for the full list.
 
 The page is in English and Japanese (日本語). It follows the browser's language; the button in the
 corner switches, and `lang=ja` or `lang=en` in a link picks one. Treasures, teki and caves use
 their in-game names in either language. Hover over or tap an icon on the map to see what it is.
 
-**Advanced options** brings over much of the CaveGen GUI:
+**Advanced options** brings over much of the CaveGen GUI. **Reset all options** at its bottom puts
+every option there back to its default (the map options, view, screen, game version, ‹ › step,
+judge and seed search fields).
 
 - **Objects**, **View**, **Generation details** and **Scores**: hide treasures (or only the
   fully buried ones, as CaveGen's `-drawNoBuriedItems`: depth at least its height), teki, plants
@@ -196,6 +198,42 @@ Checked against the generator over every Challenge Mode floor: the real exit is 
 and the odds are calibrated (the real exit gets 77% on average, as predicted, against 55% from
 the hole weights alone). Story floors get no odds: there the best score always wins. The code is
 `crates/cavegen3/src/hole_odds.rs`; the CLI draws it too (`--show holeOdds`).
+
+### Links
+
+The page keeps its link up to date as options change. A link holds only what isn't at its
+default, so plain links stay short and older links keep working. Opening a link that names any
+of these parameters sets every option from the link, using the default for anything it leaves
+out (the link wins over the options saved in this browser); the bare page, or one with only
+`lang`, uses the saved options. Unknown parameters are kept, and invalid values are ignored
+(the option stays at its default).
+
+| Parameter | Values | Default | What it sets |
+|---|---|---|---|
+| `sublevel` | `game:CAVE-n`, e.g. `pikmin2:SCx-6`, `251:AT-2`, `pikmin2:colossal+ultra+extra+5onion` | the first cave | Game, cave and sublevel (and Colossal Caverns options) |
+| `seed` | 8 hex digits (16 with `rng=switch`) | random | Seed |
+| `rng` | `switch` | GameCube/Wii | Game version |
+| `judge` | a judge's name (`score`, `pod`, `judge2`, `at`, `attk`, `cmat`, `key`, `colossal`, `mapunitcount`) or `none` | none | Judge |
+| `view` | `pod`, `olimar`, `louie`, `comedown` | the whole map | Landing or comedown view only (`landing=1` and `comedown=1` are old names for `view=pod`) |
+| `screen` | `16:9`, `4:3` | `16:9` | Screen shape for those views |
+| `step` | `c` (±1), `g` (game RNG) | `c` | What the ‹ › buttons do |
+| `water` | `0`, `1` | `1` | Water shading |
+| map options | `0`, `1` | see below | Each Objects, View, Generation details and Scores box, by its key |
+| `tests` | 1 to 100000000 | `10000` | Seed search: seeds to test |
+| `searchMode` | `c` (up from the seed), `r` (random), `g` (game RNG) | `c` | Seed search: which seeds |
+| `keep` | 1 to 500 | `20` | Seed search: how many to list |
+| `query` | a Caveripper query | empty | Seed search: query |
+| `count` | what to count | empty | Seed search: count |
+| `lang` | `en`, `ja` | the browser's language | Language |
+| `embed` | `1` | off | Compact page for embedding (below) |
+
+The map option keys (on by default: `treasures`, `teki`, `plants`, `gates`, `gateHealth`, `exits`;
+off by default: the rest) are `treasures`, `hideBuried`, `teki`, `plants`, `gates`, `gateHealth`,
+`exits`, `comedownVisible`, `landingBox`, `landingBoxOlimar`, `landingBoxLouie`, `comedownBox`,
+`quickGlance`, `pretty`, `grid`, `gauge`, `spawnpoints`, `spawnOrder`, `pathDists`, `podAngle`,
+`angles`, `doorIds`, `doorLinks`, `waypoints`, `paths`, `unitScores`, `spawnScores`, `holeOdds`,
+`tekiScores` and `doorScores`, the same names as the command line's `--show`. For example,
+`?sublevel=pikmin2:SH-6&seed=EA055864&judge=judge2&view=olimar&treasures=0&grid=1`.
 
 ### Aggregator
 
