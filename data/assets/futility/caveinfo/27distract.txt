@@ -1,0 +1,89 @@
+# CaveInfo
+{
+	{c000} 4 1 	# 階層
+	{_eof} 
+}
+1 # FloorInfo
+{
+	{f000} 4 0 	# 階はじめ
+	{f001} 4 0 	# 階おわり
+	{f002} 4 80 	# 敵最大数
+	{f003} 4 14 	# アイテム最大数
+	{f004} 4 0 	# ゲート最大数
+	{f014} 4 100 	# キャップ最大数
+	{f005} 4 4 	# ルーム数
+	{f006} 4 0.000000 	# ルートの割合
+	{f007} 4 1 	# 帰還噴水(1=あり)
+	{f008} -1 distract27.txt 	# 使用ユニット
+	{f009} -1 07.ini 	# 使用ライト
+	{f00A} -1 forest 	# VRBOX
+	{f010} 4 0 	# 階段を壊す岩で隠す(0=オフ 1=オン)
+	{f011} 4 4 	# α属性
+	{f012} 4 0 	# β属性
+	{f013} 4 1 	# 隠し床
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{_eof} 
+}
+# TekiInfo
+{
+	16 	# num
+	SnakeWhole_bird_hane 10	# weight
+	8	# type
+	SnakeCrow_bird_hane 20 	# weight
+	8 	# type
+	Hana 20 	# weight
+	1 	# type
+	Miulin 20 	# weight
+	1 	# type
+	Armor 30 	# weight
+	1 	# type
+	Sokkuri 30 	# weight
+	0 	# type
+	Sokkuri 30 	# weight
+	0 	# type
+	Sokkuri 30 	# weight
+	0 	# type
+	Ujia 30 	# weight
+	0 	# type
+	Ujib 30 	# weight
+	0 	# type
+	Tobi 30 	# weight
+	0 	# type
+	Magaret 20 	# weight
+	1 	# type
+	Magaret 8 	# weight
+	6 	# type
+	Clover 10 	# weight
+	6 	# type
+	Ooinu_l 10 	# weight
+	6 	# type
+	Ooinu_s 15 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	14 	# num
+	key 10 	# weight
+	kinoko 10 	# weight
+	kinoko_doku 10 	# weight
+	kinoko_tubu 10 	# weight
+	kuri 10 	# weight
+	leaf_kare 10 	# weight
+	leaf_yellow 10 	# weight
+	matu_bokkuri 10 	# weight
+	leaf_normal 10
+	momiji_red 10
+	momiji_kare 10
+	dia_a_red 10
+	donutswhite_s 10
+	bane_yellow 10
+}
+# GateInfo
+{
+	0 	# num
+}
+# CapInfo
+{
+	0 	# num
+}

@@ -1,0 +1,67 @@
+# CaveInfo
+{
+	{c000} 4 1 	# 階層
+	{_eof} 
+}
+1 # FloorInfo
+{
+	{f000} 4 0 	# 階はじめ
+	{f001} 4 0 	# 階おわり
+	{f002} 4 30 	# 敵最大数
+	{f003} 4 8 	# アイテム最大数
+	{f004} 4 0 	# ゲート最大数
+	{f014} 4 100 	# キャップ最大数
+	{f005} 4 2 	# ルーム数
+	{f006} 4 0.000000 	# ルートの割合
+	{f007} 4 1 	# 帰還噴水(1=あり)
+	{f008} -1 distract09.txt 	# 使用ユニット
+	{f009} -1 dark_snow_fog.ini 	# 使用ライト
+	{f00A} -1 snow 	# VRBOX
+	{f010} 4 0 	# 階段を壊す岩で隠す(0=オフ 1=オン)
+	{f011} 4 2 	# α属性
+	{f012} 4 0 	# β属性
+	{f013} 4 1 	# 隠し床
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{_eof} 
+}
+# TekiInfo
+{
+	8 	# num
+	Kumachappy 10 	# weight
+	8 	# type
+	Kumakochappy 30 	# weight
+	0 	# type
+	Kumakochappy 30 	# weight
+	0 	# type
+	Kumakochappy 30 	# weight
+	0 	# type
+	Kumakochappy 30 	# weight
+	0 	# type
+	Shijimichou 20 	# weight
+	1 	# type
+	Kabuto 20 	# weight
+	1 	# type
+	Hikarikinoko 15 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	8 	# num
+	key 10 	# weight
+	be_dama_red_l 10 	# weight
+	be_dama_yellow_l 10 	# weight
+	be_dama_blue_l 10 	# weight
+	teala_dia_a 10 	# weight
+	teala_dia_b 10 	# weight
+	teala_dia_c 10 	# weight
+	teala_dia_d 10 	# weight
+}
+# GateInfo
+{
+	0 	# num
+}
+# CapInfo
+{
+	0 	# num
+}

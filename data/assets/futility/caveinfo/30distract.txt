@@ -1,0 +1,58 @@
+# CaveInfo
+{
+	{c000} 4 1 	# 階層
+	{_eof} 
+}
+1 # FloorInfo
+{
+	{f000} 4 0 	# 階はじめ
+	{f001} 4 0 	# 階おわり
+	{f002} 4 1 	# 敵最大数
+	{f003} 4 16 	# アイテム最大数
+	{f004} 4 1 	# ゲート最大数
+	{f005} 4 2 	# ルーム数
+	{f006} 4 0.000000 	# ルートの割合
+	{f007} 4 1 	# 帰還噴水(1=あり)
+	{f008} -1 distract30.txt 	# 使用ユニット
+	{f009} -1 06.ini 	# 使用ライト
+	{f00A} -1 none	# VRBOX
+	{f010} 4 0 	# 階段を壊す岩で隠す(0=オフ 1=オン)
+	{f011} 4 5 	# α属性
+	{f012} 4 1 	# β属性
+	{f013} 4 0 	# 隠し床
+	{_eof} 
+}
+# TekiInfo
+{
+	2 	# num
+	BigTreasure 10 	# weight
+	1 	# type
+	HikariKinoko 30 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	16 	# num
+	key 10
+	chess_king_white 10
+	chess_queen_black 10
+	doll 10
+	dia_c_blue 10
+	diamond_red 10
+	diamond_blue 10
+	diamond_blue_l 10
+	haniwa 10
+	flask 10
+	kouseki_suisyou 10
+	silver_medal 10
+	whistle 10
+	diamond_green 10
+	dia_c_green 10
+	dia_c_red 10
+}
+# GateInfo
+{
+	1 	# num
+	gate 0.000300 	# life
+	1 	# weight
+}

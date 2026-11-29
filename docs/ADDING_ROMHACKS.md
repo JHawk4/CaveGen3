@@ -66,7 +66,8 @@ Pick one of these:
   `apply_xdelta.py` checks every window's checksum, so a wrong source ISO stops with an error.
   Piki 2, Hallow's Haunt, Pikmin 2: Regrown and BIKMIN PC were added this way, from their
   patches applied to the retail USA disc. It also reads patches made with xdelta3's LZMA
-  secondary compression (`-S lzma`), as BIKMIN PC's is. The importer also reads two archive quirks
+  secondary compression (`-S lzma`), as BIKMIN PC's is. Trials of Futility ships as a built ISO, so it
+  only needed `extract_gcm.py` and the importer. The importer also reads two archive quirks
   Hallow's Haunt has and wszst doesn't: Yay0 compression, and RARC headers that claim more
   bytes than the data holds.
 

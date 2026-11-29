@@ -291,6 +291,7 @@ const STRINGS = {
       hallowshaunthard: "Hallow's Haunt (Hard)",
       regrown: "Pikmin 2: Regrown",
       bikminpc: "BIKMIN PC",
+      futility: "Trials of Futility",
     },
   },
   ja: {
@@ -580,12 +581,13 @@ const STRINGS = {
       hallowshaunthard: "Hallow's Haunt (Hard)",
       regrown: "Pikmin 2: Regrown",
       bikminpc: "BIKMIN PC",
+      futility: "Trials of Futility",
     },
   },
 };
 
 // Not Object.keys(gameNames): JavaScript lists number-like keys such as "251" first.
-const GAME_ORDER = ["pikmin2", "251", "newyear", "newyearkaizo", "colossal", "216", "bikmin", "torture", "piki2", "hallowshaunt", "hallowshaunteasy", "hallowshaunthard", "regrown", "bikminpc"];
+const GAME_ORDER = ["pikmin2", "251", "newyear", "newyearkaizo", "colossal", "216", "bikmin", "torture", "piki2", "hallowshaunt", "hallowshaunteasy", "hallowshaunthard", "regrown", "bikminpc", "futility"];
 
 // Teki whose icons aren't in the game's enemy icon set (same list as Caveripper).
 const SPECIAL_TEKI = {

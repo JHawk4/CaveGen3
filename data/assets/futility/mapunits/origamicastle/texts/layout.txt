@@ -1,0 +1,272 @@
+# basegen file
+30 	 # num gens
+# basegen 0
+{
+	7 	# type [Start]
+	-49.000000 167.000000 276.000000 	# pos
+	180.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 1
+{
+	4 	# type [fixobj]
+	1338 0 592 	# pos
+	90.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 2
+{
+	4 	# type [FixObj]
+	616 0 1130 	# pos
+	135.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 3
+{
+	4 	# type [FixObj]
+	-688 0 1290 	# pos
+	225.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 4
+{
+	4 	# type [FixObj]
+	-1165 0 -1476 	# pos
+	90.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 5
+{
+	2 	# type [Item]
+	-1270 107 -680 	# pos
+	90.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 6
+{
+	2 	# type [Item]
+	38 107 -1356 	# pos
+	180.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 6
+{
+	2 	# type [Item]
+	920 107 1137 	# pos
+	-145.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 6
+{
+	2 	# type [Item]
+	1395 0 -920 	# pos
+	180.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 6
+{
+	2 	# type [Item]
+	781 167 -312 	# pos
+	180.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 6
+{
+	2 	# type [Item]
+	-1310 0 542 	# pos
+	180.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 6
+{
+	2 	# type [Item]
+	1261 0 1127 	# pos
+	180.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 6
+{
+	2 	# type [Item]
+	-840 82 -825 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 15
+{
+	8 	# type [Teki F]
+	-1014 82.2 993 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 16
+{
+	8 	# type [Teki F]
+	-1128 82.2 42 	# pos
+	90.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 23
+{
+	1 	# type [Teki B]
+	1200 167 -250 	# pos
+	-30.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 24
+{
+	1 	# type [Teki B]
+	1050 167 200 	# pos
+	180.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 25
+{
+	1 	# type [Teki B]
+	370 0 -460 	# pos
+	60.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 26
+{
+	1 	# type [Teki B]
+	-340 0 -300 	# pos
+	215.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 27
+{
+	1 	# type [Teki B]
+	-410 0 -900 	# pos
+	125.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 27
+{
+	1 	# type [Teki B]
+	970 0 -1000 	# pos
+	125.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 27
+{
+	1 	# type [Teki B]
+	-660 0 230 	# pos
+	125.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 27
+{
+	1 	# type [Teki B]
+	-60 0 811 	# pos
+	125.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 27
+{
+	1 	# type [Teki B]
+	1030 0 555 	# pos
+	125.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 28
+{
+	0 	# type [Teki A]
+	1050 167 -100 	# pos
+	40.000000 	# ang
+	100.000000 	# radius
+	1 	# min num
+	3 	# max num
+}
+# basegen 29
+{
+	0 	# type [Teki A]
+	-1190 0 -1040 	# pos
+	70.000000 	# ang
+	100.000000 	# radius
+	1 	# min num
+	3 	# max num
+}
+# basegen 28
+{
+	0 	# type [Teki A]
+	-550 0 800 	# pos
+	180.000000 	# ang
+	100.000000 	# radius
+	1 	# min num
+	3 	# max num
+}
+# basegen 29
+{
+	0 	# type [Teki A]
+	440 0 750 	# pos
+	135.000000 	# ang
+	100.000000 	# radius
+	1 	# min num
+	3 	# max num
+}
+# basegen 28
+{
+	0 	# type [Teki A]
+	500 0 -50 	# pos
+	0.000000 	# ang
+	100.000000 	# radius
+	1 	# min num
+	3 	# max num
+}
+# basegen 29
+{
+	0 	# type [Teki A]
+	0 0 -960 	# pos
+	0.000000 	# ang
+	100.000000 	# radius
+	1 	# min num
+	3 	# max num
+}
