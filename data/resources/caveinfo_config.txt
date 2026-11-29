@@ -418,3 +418,47 @@ regrown,    Bully Den,             true,  ch_MIYA_trap.txt,                 CH27
 regrown,    Lands of Torture,      true,  ch_MAT_flier.txt,                 CH28, LoT
 regrown,    Concealed Meadow,      true,  ch_MUKI_enemyzero.txt,            CH29, CM
 regrown,    Tyrant's Trials,       true,  ch_MUKI_king.txt,                 CH30, TT
+bikminpc,   Kermit Cave,           false, tutorial_1.txt,                   KC, EC
+bikminpc,   Tennis Match,          false, tutorial_2.txt,                   TM, SCx, stc
+bikminpc,   Cavern O' Garf,        false, tutorial_3.txt,                   COG, FC
+bikminpc,   Hole of OSwogs,        false, forest_1.txt,                     HoO, HoB
+bikminpc,   White Bower Garden,    false, forest_2.txt,                     WBG, WFG
+bikminpc,   Brainlet Kingdom,      false, forest_3.txt,                     BrK, BK
+bikminpc,   Mushroom Sewers,       false, forest_4.txt,                     MS, SH
+bikminpc,   Citadel of Skooks,     false, yakushima_1.txt,                  CoSk, CoS
+bikminpc,   Thicc Lad's Kitchen,   false, yakushima_2.txt,                  TLK, GK
+bikminpc,   Cow Room,              false, yakushima_3.txt,                  CwR, SR
+bikminpc,   Cola Castle,           false, yakushima_4.txt,                  ClC, SC, smc
+bikminpc,   That Cave,             false, last_1.txt,                       TC, CoC
+bikminpc,   Hydrogen Hydroxide,    false, last_2.txt,                       HyH, HoH
+bikminpc,   Gay Baby Jail,         false, last_3.txt,                       GBJ, DD
+bikminpc,   Explorer's Cave,       true,  ch_ABEM_tutorial.txt,             CH1, EC, exc
+bikminpc,   Novice Training,       true,  ch_NARI_07whitepurple.txt,        CH2, NT
+bikminpc,   Lost Toy Box,          true,  ch_NARI_03toy.txt,                CH3, LTB
+bikminpc,   Creator's Garden,      true,  ch_NARI_01kusachi.txt,            CH4, CG
+bikminpc,   Green Hole,            true,  ch_ABEM_LeafChappy.txt,           CH5, GH
+bikminpc,   Hot House,             true,  ch_NARI_05start3easy.txt,         CH6, HH
+bikminpc,   Brawny Abyss,          true,  ch_MUKI_metal.txt,                CH7, BA
+bikminpc,   Red Chasm,             true,  ch_MAT_limited_time.txt,          CH8, RC
+bikminpc,   Trampled Garden,       true,  ch_MAT_t_hunter_hana.txt,         CH9, TG
+bikminpc,   Twilight Garden,       true,  ch_MUKI_damagumo.txt,             CH10, TG, twg, tlg
+bikminpc,   Cryptic Cavern,        true,  ch_MAT_t_hunter_enemy.txt,        CH11, CC
+bikminpc,   Concrete Maze,         true,  ch_MAT_conc_cave.txt,             CH12, CM
+bikminpc,   Collector's Room,      true,  ch_NARI_04series.txt,             CH13, CR
+bikminpc,   WAHvil Nest,           true,  ch_MAT_t_hunter_otakara.txt,      CH14, WN, DN
+bikminpc,   Cavernous Abyss,       true,  ch_MUKI_bigfoot.txt,              CH15, CA
+bikminpc,   Snack Pit,             true,  ch_MIYA_oopan.txt,                CH16, SP
+bikminpc,   Three Color Training,  true,  ch_MAT_yellow_purple_white.txt,   CH17, TCT
+bikminpc,   Hazard Training,       true,  ch_MUKI_redblue.txt,              CH18, HT
+bikminpc,   Cave of Snarls,        true,  ch_NARI_08tobasare.txt,           CH19, CoS, csn, cosn
+bikminpc,   Giant's Bath,          true,  ch_NARI_02tile.txt,               CH20, GB, tgb
+bikminpc,   Rumbling Grotto,       true,  ch_MAT_crawler.txt,               CH21, RG
+bikminpc,   Subterranean Lair,     true,  ch_MAT_route_rover.txt,           CH22, SL, stl
+bikminpc,   Hidden Garden,         true,  ch_MUKI_enemyzero.txt,            CH23, HG
+bikminpc,   Abduction Den,         true,  ch_NARI_09suikomi.txt,            CH24, AD
+bikminpc,   Secret Testing Range,  true,  ch_MUKI_houdai.txt,               CH25, STR
+bikminpc,   Breeding Ground,       true,  ch_NARI_06start3hard.txt,         CH26, BG
+bikminpc,   Cave of Pain,          true,  ch_MAT_flier.txt,                 CH27, CoP, cp
+bikminpc,   Bully Den,             true,  ch_MIYA_trap.txt,                 CH28, BD
+bikminpc,   Sniper Room,           true,  ch_MUKI_bombing.txt,              CH29, SR, snr
+bikminpc,   Emperor's Realm,       true,  ch_MUKI_king.txt,                 CH30, ER
