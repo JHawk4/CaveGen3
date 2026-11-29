@@ -1,0 +1,104 @@
+# Caveinfo - Made with Drought Ender's Cave Creator
+{
+	{c000} 4 2 	# Floor Count
+	{_eof} 
+}
+2 # FloorInfo
+{
+	{f000} 4 0 	# Floor Start
+	{f001} 4 0 	# Floor End
+	{f002} 4 3 	# Teki Spawns
+	{f003} 4 8 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 1_units_houdai_metal.txt 	# Units File
+	{f009} -1 light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	2 	# num
+	Clam 10 	# weight
+	1 	# type
+	RedPom 10 	# weight
+	1 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	castanets 80 	# weight
+}
+# Gateinfo
+{
+	1 	# num
+	gate 1000.00 	# life
+	1 	# weight
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 1 	# Floor Start
+	{f001} 4 1 	# Floor End
+	{f002} 4 24 	# Teki Spawns
+	{f003} 4 1 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 2 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 1_units_houdai_metal.txt 	# Units File
+	{f009} -1 jyoou_light_lv3.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	6 	# num
+	Kochappy 40 	# weight
+	0 	# type
+	KumaChappy 10 	# weight
+	1 	# type
+	Egg 20 	# weight
+	0 	# type
+	$1BlueChappy_key 10 	# weight
+	1 	# type
+	KareOoinu_l 10 	# weight
+	6 	# type
+	KareOoinu_s 6 	# weight
+	6 	# type
+}
+# Iteminfo
+{
+	1 	# num
+	castanets 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+ÿÿÿÿÿÿÿÿÿ

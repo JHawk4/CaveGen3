@@ -1,0 +1,115 @@
+# BaseGen file
+14	# num gens
+# basegenn
+{
+	4 	# type [Hole or Geyser]
+	255.0 0.0 -255.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	2 	# type [Treasure]
+	-240.0 90.0 230.0 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-240.0 0.0 -133.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	224.9 0.0 -38.35 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-75.0 60.21803 30.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	2	# min num
+	4	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	150.0 66.229279 200.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	2	# min num
+	4	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-76.7 0.0 -120.25 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	2	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	122.0 0.0 -91.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-147.0 0.0 -213.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	276.0 0.0 72.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	3.0 0.0 -200.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	-30.0 142.475176 234.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	6 	# type [Plant]
+	198.0 60.14716 304.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-105.6 150.0 293.6 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1	# min num
+	1	# max num
+}

@@ -1,0 +1,83 @@
+# BaseGen file
+9 	 # num gens
+# basegen 0
+{
+	7 	# type [Start]
+	0.000000 0.000000 680.000000 	# pos
+	180.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 1
+{
+	4 	# type [FixObj]
+	-340.000000 30.000000 -680.000000 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 2
+{
+	1 	# type [Teki B]
+	0.000000 0.000000 -255.0000000 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 3
+{
+	0 	# type [Teki A]
+	0.000000 0.000000 -75.0000000 	# pos
+	0.000000 	# ang
+	200.000000 	# radius
+	1 	# min num
+	30 	# max num
+}
+# basegen 4
+{
+	8 	# type [Teki F]
+	0.000000 0.000000 -255.0000000 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 5
+{
+	8 	# type [Teki F]
+	-180.000000 0.000000 0.0000000 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 6
+{
+	8 	# type [Teki F]
+	180.000000 0.000000 0.0000000 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 7
+{
+	6 	# type [Plant]
+	75.000000 0.000000 -155.0000000 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+# basegen 8
+{
+	6 	# type [Plant]
+	-75.000000 0.000000 -155.0000000 	# pos
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}

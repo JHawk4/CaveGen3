@@ -1,0 +1,255 @@
+# Caveinfo - Made with Drought Ender's Cave Creator
+{
+	{c000} 4 5 	# Floor Count
+	{_eof} 
+}
+5 # FloorInfo
+{
+	{f000} 4 0 	# Floor Start
+	{f001} 4 0 	# Floor End
+	{f002} 4 11 	# Teki Spawns
+	{f003} 4 4 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 1 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 1_MAT_manp_2_conc.txt 	# Units File
+	{f009} -1 normal_light_cha.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 2 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	FireOtakara_bead_r 30 	# weight
+	5 	# type
+	FireOtakara_be_dama_red 40 	# weight
+	1 	# type
+	FireOtakara_proton_x 40 	# weight
+	1 	# type
+}
+# Iteminfo
+{
+	4 	# num
+	key 10 	# weight
+	toy_ring_c_blue 10 	# weight
+	ichigo_l 10 	# weight
+	fire 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 1 	# Floor Start
+	{f001} 4 1 	# Floor End
+	{f002} 4 13 	# Teki Spawns
+	{f003} 4 3 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.200000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 3_units_d_f_ujikou_tile.txt 	# Units File
+	{f009} -1 suityu_light_lv2.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 3 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	5 	# num
+	$1WaterOtakara_be_dama_blue 20 	# weight
+	5 	# type
+	WaterOtakara_bead_i 30 	# weight
+	1 	# type
+	WaterOtakara_bead_w 30 	# weight
+	5 	# type
+	WaterOtakara_soda_of_summer 30 	# weight
+	1 	# type
+	BluePom 10 	# weight
+	8 	# type
+}
+# Iteminfo
+{
+	3 	# num
+	ahiru 10 	# weight
+	water 10 	# weight
+	key 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 2 	# Floor Start
+	{f001} 4 2 	# Floor End
+	{f002} 4 15 	# Teki Spawns
+	{f003} 4 3 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.100000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 3_ABE_sak1_sak2_hit1_tsuchi.txt 	# Units File
+	{f009} -1 normal_light_lv3.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	GasOtakara_maple 40 	# weight
+	5 	# type
+	$1GasOtakara_bead_p 20 	# weight
+	1 	# type
+	GasOtakara_be_dama_blue_l 40 	# weight
+	1 	# type
+	GasOtakara_universal_sketch 40 	# weight
+	5 	# type
+}
+# Iteminfo
+{
+	3 	# num
+	sour 10 	# weight
+	gas 10 	# weight
+	key 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 3 	# Floor Start
+	{f001} 4 3 	# Floor End
+	{f002} 4 12 	# Teki Spawns
+	{f003} 4 4 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 2_MAT_h335_h447_metal.txt 	# Units File
+	{f009} -1 metal_light_lv1.ini 	# Lighting File
+	{f00A} -1 ice 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 1 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	6 	# num
+	$1ElecOtakara_be_dama_yellow 20 	# weight
+	1 	# type
+	$4BombOtakara 20 	# weight
+	5 	# type
+	ElecOtakara_bead_c 20 	# weight
+	0 	# type
+	ElecOtakara_pschitt 20 	# weight
+	1 	# type
+	ElecOtakara_j_block_yellow 20 	# weight
+	5 	# type
+	ElecOtakara_g_futa_hiruzen 20 	# weight
+	5 	# type
+}
+# Iteminfo
+{
+	3 	# num
+	key 10 	# weight
+	elec 10 	# weight
+	honeylisp_nectar 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	1 	# num
+	0 	# captype
+	YellowPom 10 	# weight
+	1 	# type
+}
+# FloorInfo
+{
+	{f000} 4 4 	# Floor Start
+	{f001} 4 4 	# Floor End
+	{f002} 4 1 	# Teki Spawns
+	{f003} 4 0 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 0 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 1 	# Place Geyser
+	{f008} -1 1_units_otakara_tile.txt 	# Units File
+	{f009} -1 oootakara_light.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 3 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	1 	# num
+	Hydrant_key 10 	# weight
+	1 	# type
+}
+# Iteminfo
+{
+	0 	# num
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

@@ -1,0 +1,113 @@
+# CaveInfo
+{
+	{c000} 4 2 	# ŠK‘w
+	{_eof} 
+}
+2 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 5 	# “GÅ‘å”
+	{f003} 4 3 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 0 	# ƒQ[ƒgÅ‘å”
+	{f014} 4 0 	# ƒLƒƒƒbƒvÅ‘å”
+	{f005} 4 3 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 2_units_nor_tekiF_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 metal_light_cha.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{f017} 4 0 	# ’¾‚Ş•Ç
+	{_eof} 
+}
+# TekiInfo
+{
+	5 	# num
+	Fkabuto_key 10 	# weight
+	8 	# type
+	YellowKochappy_be_dama_blue 30 	# weight
+	1 	# type
+	Tank_be_dama_red_l 10 	# weight
+	1 	# type
+	DaiodoRed 5 	# weight
+	6 	# type
+	DaiodoGreen 5 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	3 	# num
+	gear_silver 10 	# weight
+	nut 10 	# weight
+	bolt 10 	# weight
+}
+# GateInfo
+{
+	0 	# num
+}
+# CapInfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 1 	# ŠK‚Í‚¶‚ß
+	{f001} 4 1 	# ŠK‚¨‚í‚è
+	{f002} 4 5 	# “GÅ‘å”
+	{f003} 4 3 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 0 	# ƒQ[ƒgÅ‘å”
+	{f014} 4 0 	# ƒLƒƒƒbƒvÅ‘å”
+	{f005} 4 2 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 2_units_mid1_nor22_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 metal_light_cha.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 build 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{f017} 4 0 	# ’¾‚Ş•Ç
+	{_eof} 
+}
+# TekiInfo
+{
+	5 	# num
+	Rkabuto_key 10 	# weight
+	1 	# type
+	BlueKochappy_be_dama_yellow 30 	# weight
+	1 	# type
+	Tank_be_dama_red_l 10 	# weight
+	1 	# type
+	DaiodoRed 5 	# weight
+	6 	# type
+	DaiodoGreen 5 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	3 	# num
+	gear 10 	# weight
+	nut_l 10 	# weight
+	bolt_l 10 	# weight
+}
+# GateInfo
+{
+	0 	# num
+}
+# CapInfo
+{
+	1 	# num
+	0 	# captype
+	Egg 20 	# weight
+	1 	# type
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

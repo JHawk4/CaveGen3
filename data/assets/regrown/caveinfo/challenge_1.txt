@@ -1,0 +1,653 @@
+# CaveInfo
+{
+	{c000} 4 15 	# ŠK‘w
+	{_eof} 
+}
+15 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 12 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 units_tekitest.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1  	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	YellowKochappy 	50 	# weight
+	0 	# type
+	YellowChappy_be_dama_red	20 	# weight
+	1 	# type
+	Jigumo 30 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	7 	# num
+	key	10 	# weight
+	ahiru	10 	# weight
+	bell_blue	10 	# weight
+	be_dama_blue_l	10 	# weight
+	be_dama_red	10 	# weight
+	teala_dia_a 20 	# weight
+	teala_dia_b 30 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 1 	# ŠK‚Í‚¶‚ß
+	{f001} 4 1 	# ŠK‚¨‚í‚è
+	{f002} 4 12 	# “GÅ‘å”
+	{f003} 4 15 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_tsuchi.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 f010 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	Egg	1 	# weight
+	0 	# type
+	YellowChappy	20 	# weight
+	1 	# type
+	Armor 	20 	# weight
+	1 	# type
+	FireOtakara 40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	7 	# num
+	key		10 	# weight
+	turi_uki	10 	# weight
+	watch		10 	# weight
+	teala_dia_d 	30 	# weight
+	teala_dia_d 	20 	# weight
+	be_dama_yellow_l	10 	# weight
+	momiji_kare	1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 2 	# ŠK‚Í‚¶‚ß
+	{f001} 4 2 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 16 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 3 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	ElecBug	60 	# weight
+	0 	# type
+	YellowChappy	20 	# weight
+	1 	# type
+	Kurage	40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	6 	# num
+	key		10 	# weight
+	teala_dia_a	20 	# weight
+	teala_dia_c	30 	# weight
+	kan_b_silver	20 	# weight
+	be_dama_red_l	10 	# weight
+	momiji_kare	1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 3 	# ŠK‚Í‚¶‚ß
+	{f001} 4 3 	# ŠK‚¨‚í‚è
+	{f002} 4 13 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 3 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	2 	# num
+	BombSarai	40 	# weight
+	1 	# type
+	FireOtakara 40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	6 	# num
+	key		10 	# weight
+	creap		20 	# weight
+	bell_blue	10 	# weight
+	watch		10 	# weight
+	be_dama_red_l	10 	# weight
+	be_dama_red	30	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 4 	# ŠK‚Í‚¶‚ß
+	{f001} 4 4 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 3 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	FireChappy	10 	# weight
+	1 	# type
+	YellowChappy	30 	# weight
+	1 	# type
+	Kurage		20 	# weight
+	1 	# type
+	ElecBug		50 	# weight
+	0 	# type
+}
+# ItemInfo
+{
+	8 	# num
+	key	10 	# weight
+	ahiru	10 	# weight
+	bell_blue	10 	# weight
+	kan_b_silver 20 	# weight
+	teala_dia_a 10 	# weight
+	teala_dia_b 10 	# weight
+	teala_dia_c 10 	# weight
+	teala_dia_d 10 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 5 	# ŠK‚Í‚¶‚ß
+	{f001} 4 5 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 12 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 units_tekitest.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1  	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	YellowKochappy 	50 	# weight
+	0 	# type
+	YellowChappy_be_dama_red	20 	# weight
+	1 	# type
+	Jigumo 30 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	7 	# num
+	key	10 	# weight
+	ahiru	10 	# weight
+	bell_blue	10 	# weight
+	be_dama_blue_l	10 	# weight
+	be_dama_red	10 	# weight
+	teala_dia_a 20 	# weight
+	teala_dia_b 30 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 6 	# ŠK‚Í‚¶‚ß
+	{f001} 4 6 	# ŠK‚¨‚í‚è
+	{f002} 4 12 	# “GÅ‘å”
+	{f003} 4 15 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_tsuchi.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 f010 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	Egg	1 	# weight
+	0 	# type
+	YellowChappy	20 	# weight
+	1 	# type
+	Armor 	20 	# weight
+	1 	# type
+	FireOtakara 40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	7 	# num
+	key		10 	# weight
+	turi_uki	10 	# weight
+	watch		10 	# weight
+	teala_dia_d 	30 	# weight
+	teala_dia_d 	20 	# weight
+	be_dama_yellow_l	10 	# weight
+	momiji_kare	1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 7 	# ŠK‚Í‚¶‚ß
+	{f001} 4 7 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 16 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	ElecBug	60 	# weight
+	0 	# type
+	YellowChappy	20 	# weight
+	1 	# type
+	Kurage	40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	6 	# num
+	key		10 	# weight
+	teala_dia_a	20 	# weight
+	teala_dia_c	30 	# weight
+	kan_b_silver	20 	# weight
+	be_dama_red_l	10 	# weight
+	momiji_kare	1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 8 	# ŠK‚Í‚¶‚ß
+	{f001} 4 8 	# ŠK‚¨‚í‚è
+	{f002} 4 13 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	2 	# num
+	BombSarai	40 	# weight
+	1 	# type
+	FireOtakara 40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	6 	# num
+	key		10 	# weight
+	creap		20 	# weight
+	bell_blue	10 	# weight
+	watch		10 	# weight
+	be_dama_red_l	10 	# weight
+	be_dama_red	30	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 9 	# ŠK‚Í‚¶‚ß
+	{f001} 4 9 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	FireChappy	10 	# weight
+	1 	# type
+	YellowChappy	30 	# weight
+	1 	# type
+	Kurage		20 	# weight
+	1 	# type
+	ElecBug		50 	# weight
+	0 	# type
+}
+# ItemInfo
+{
+	8 	# num
+	key	10 	# weight
+	ahiru	10 	# weight
+	bell_blue	10 	# weight
+	kan_b_silver 20 	# weight
+	teala_dia_a 10 	# weight
+	teala_dia_b 10 	# weight
+	teala_dia_c 10 	# weight
+	teala_dia_d 10 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 10 	# ŠK‚Í‚¶‚ß
+	{f001} 4 10 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 12 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 units_tekitest.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1  	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	YellowKochappy 	50 	# weight
+	0 	# type
+	YellowChappy_be_dama_red	20 	# weight
+	1 	# type
+	Jigumo 30 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	7 	# num
+	key	10 	# weight
+	ahiru	10 	# weight
+	bell_blue	10 	# weight
+	be_dama_blue_l	10 	# weight
+	be_dama_red	10 	# weight
+	teala_dia_a 20 	# weight
+	teala_dia_b 30 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 11 	# ŠK‚Í‚¶‚ß
+	{f001} 4 11 	# ŠK‚¨‚í‚è
+	{f002} 4 12 	# “GÅ‘å”
+	{f003} 4 15 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_tsuchi.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 f010 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	Egg	1 	# weight
+	0 	# type
+	YellowChappy	20 	# weight
+	1 	# type
+	Armor 	20 	# weight
+	1 	# type
+	FireOtakara 40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	7 	# num
+	key		10 	# weight
+	turi_uki	10 	# weight
+	watch		10 	# weight
+	teala_dia_d 	30 	# weight
+	teala_dia_d 	20 	# weight
+	be_dama_yellow_l	10 	# weight
+	momiji_kare	1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 12 	# ŠK‚Í‚¶‚ß
+	{f001} 4 12 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 16 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	ElecBug	60 	# weight
+	0 	# type
+	YellowChappy	20 	# weight
+	1 	# type
+	Kurage	40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	6 	# num
+	key		10 	# weight
+	teala_dia_a	20 	# weight
+	teala_dia_c	30 	# weight
+	kan_b_silver	20 	# weight
+	be_dama_red_l	10 	# weight
+	momiji_kare	1 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 13 	# ŠK‚Í‚¶‚ß
+	{f001} 4 13 	# ŠK‚¨‚í‚è
+	{f002} 4 13 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	2 	# num
+	BombSarai	40 	# weight
+	1 	# type
+	FireOtakara 40 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	6 	# num
+	key		10 	# weight
+	creap		20 	# weight
+	bell_blue	10 	# weight
+	watch		10 	# weight
+	be_dama_red_l	10 	# weight
+	be_dama_red	30	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 14 	# ŠK‚Í‚¶‚ß
+	{f001} 4 14 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	FireChappy	10 	# weight
+	1 	# type
+	YellowChappy	30 	# weight
+	1 	# type
+	Kurage		20 	# weight
+	1 	# type
+	ElecBug		50 	# weight
+	0 	# type
+}
+# ItemInfo
+{
+	8 	# num
+	key	10 	# weight
+	ahiru	10 	# weight
+	bell_blue	10 	# weight
+	kan_b_silver 20 	# weight
+	teala_dia_a 10 	# weight
+	teala_dia_b 10 	# weight
+	teala_dia_c 10 	# weight
+	teala_dia_d 10 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}ÿÿ

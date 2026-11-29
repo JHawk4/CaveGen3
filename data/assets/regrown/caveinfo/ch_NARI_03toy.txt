@@ -1,0 +1,124 @@
+# Caveinfo - Made with Drought Ender's Cave Creator
+{
+	{c000} 4 2 	# Floor Count
+	{_eof} 
+}
+2 # FloorInfo
+{
+	{f000} 4 0 	# Floor Start
+	{f001} 4 0 	# Floor End
+	{f002} 4 7 	# Teki Spawns
+	{f003} 4 4 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 1 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 1_NARI_hit6x6_toy.txt 	# Units File
+	{f009} -1 toy_light_cha.ini 	# Lighting File
+	{f00A} -1 flooring 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 5 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 1 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	7 	# num
+	SleepyBulbear_key 10 	# weight
+	8 	# type
+	KumaKochappy_gold_medal 10 	# weight
+	1 	# type
+	Kochappy_silver_medal 10 	# weight
+	1 	# type
+	Kochappy_toy_gentle 10 	# weight
+	1 	# type
+	Kochappy_dia_c_blue 10 	# weight
+	0 	# type
+	Kochappy_dia_c_green 10 	# weight
+	0 	# type
+	Kochappy_dia_b_red 10 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	4 	# num
+	be_dama_red_l 10 	# weight
+	be_dama_yellow_l 10 	# weight
+	be_dama_blue_l 10 	# weight
+	castanets 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 1 	# Floor Start
+	{f001} 4 1 	# Floor End
+	{f002} 4 8 	# Teki Spawns
+	{f003} 4 6 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 0 	# Dead End Percent
+	{f005} 4 1 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 1 	# Place Geyser
+	{f008} -1 1_units_large_toy.txt 	# Units File
+	{f009} -1 toy_light_cha.ini 	# Lighting File
+	{f00A} -1 flooring 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 5 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 1 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	8 	# num
+	BlueChappy_key 10 	# weight
+	8 	# type
+	BlueKochappy_gold_medal 10 	# weight
+	1 	# type
+	BlueKochappy_silver_medal 10 	# weight
+	1 	# type
+	BlueKochappy_donutschoco_s 10 	# weight
+	1 	# type
+	BlueKochappy_teala_dia_b 10 	# weight
+	0 	# type
+	BlueKochappy_teala_dia_d 10 	# weight
+	0 	# type
+	BlueKochappy_toy_ring_b_red 10 	# weight
+	0 	# type
+	Bkabuto_honeylisp_nectar 10 	# weight
+	1 	# type
+}
+# Iteminfo
+{
+	6 	# num
+	diamond_red 10 	# weight
+	diamond_blue_l 10 	# weight
+	toy_ring_a_blue 10 	# weight
+	kan 10 	# weight
+	bane_red 10 	# weight
+	toy_ring_b_green 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

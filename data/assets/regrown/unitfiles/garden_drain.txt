@@ -1,0 +1,16 @@
+#
+#
+#	units definition file
+#
+#
+1 	# number of units
+# room_customrest
+{
+	1 	# version
+	garden_drain 	# foldername
+	17 13 	# dX/dZ ; cell size
+	1 	# room type
+	0 1 	# room Flags
+	0 	# num doors
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿ

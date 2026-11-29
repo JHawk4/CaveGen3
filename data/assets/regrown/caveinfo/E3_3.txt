@@ -1,0 +1,216 @@
+# CaveInfo
+{
+	{c000} 4 5 	# ŠK‘w
+	{_eof} 
+}
+5 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 20 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 3 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_tsuchi.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1  	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	YellowChappy	20 	# weight
+	1 	# type
+	Armor	20 	# weight
+	1 	# type
+	YellowKochappy	1 	# weight
+	0 	# type
+	Egg	100 	# weight
+	0 	# type
+}
+# ItemInfo
+{
+	5 	# num
+	ahiru		10 	# weight
+	kan_b_silver	10 	# weight
+	creap		10 	# weight
+	watch		10 	# weight
+	turi_uki	10 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 1 	# ŠK‚Í‚¶‚ß
+	{f001} 4 1 	# ŠK‚¨‚í‚è
+	{f002} 4 12 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 4 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.100000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	YellowChappy	20 	# weight
+	1 	# type
+	BombSarai	30 	# weight
+	1 	# type
+	YellowKochappy	1 	# weight
+	0 	# type
+}
+# ItemInfo
+{
+	5 	# num
+	watch	10 	# weight
+	be_dama_red_l	10 	# weight
+	turi_uki	20 	# weight
+	teala_dia_a 30 	# weight
+	teala_dia_b 30 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 2 	# ŠK‚Í‚¶‚ß
+	{f001} 4 2	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 4 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 4 	# ƒ‹[ƒ€”
+	{f006} 4 0.100000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	FireOtakara	40 	# weight
+	1 	# type
+	YellowChappy	20 	# weight
+	1 	# type
+	ElecBug 80 	# weight
+	0 	# type
+}
+# ItemInfo
+{
+	5 	# num
+	ahiru	10 	# weight
+	be_dama_yellow	10 	# weight
+	kan_b_silver	20 	# weight
+	creap 30 	# weight
+	teala_dia_c 30 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 3 	# ŠK‚Í‚¶‚ß
+	{f001} 4 3 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 6 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.100000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 bluefog00.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	ElecBug 1 	# weight
+	0 	# type
+	Kurage	30 	# weight
+	1 	# type
+	YellowChappy	30 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	6 	# num
+	bell_blue	10 	# weight
+	watch		10 	# weight
+	teala_dia_a 10 	# weight
+	teala_dia_b 10 	# weight
+	teala_dia_c 20 	# weight
+	teala_dia_d 20 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 4 	# ŠK‚Í‚¶‚ß
+	{f001} 4 4 	# ŠK‚¨‚í‚è
+	{f002} 4 15 	# “GÅ‘å”
+	{f003} 4 10 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 6 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 6 	# ƒ‹[ƒ€”
+	{f006} 4 0.100000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 E3_units_tsuchi.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1  	# VRBOX
+	{f010} 4 1 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{_eof} 
+}
+# TekiInfo
+{
+	4 	# num
+	FireChappy 10 	# weight
+	1 	# type
+	Kurage	40 	# weight
+	1 	# type
+	FireOtakara	20 	# weight
+	1 	# type
+	FireOtakara	20 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	5 	# num
+	creap	10 	# weight
+	watch	10 	# weight
+	be_dama_blue_l	20	# weight	
+	teala_dia_a 30 	# weight
+	teala_dia_b 30 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

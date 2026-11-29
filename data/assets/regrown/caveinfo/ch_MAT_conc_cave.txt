@@ -1,0 +1,185 @@
+# CaveInfo
+{
+	{c000} 4 3 	# ŠK‘w
+	{_eof} 
+}
+3 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 8 	# “GÅ‘å”
+	{f003} 4 1 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 4 	# ƒQ[ƒgÅ‘å”
+	{f014} 4 10 	# ƒLƒƒƒbƒvÅ‘å”
+	{f005} 4 6 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 4_MAT_c_d_k_n_conc.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 normal_light_cha.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 none 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 2 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{_eof} 
+}
+# TekiInfo
+{
+	9 	# num
+	Tanpopo 10 	# weight
+	1 	# type
+	Clover 10 	# weight
+	1 	# type
+	HikariKinoko 10 	# weight
+	1 	# type
+	Wakame_l 10 	# weight
+	1 	# type
+	Tukushi 10 	# weight
+	1 	# type
+	Magaret 10 	# weight
+	1 	# type
+	Ooinu_l 20 	# weight
+	1 	# type
+	KareOoinu_s 10 	# weight
+	6 	# type
+	Ooinu_s 10 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	1 	# num
+	key 10 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 1.000000 	# life
+	1 	# weight
+}
+# CapInfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 1 	# ŠK‚Í‚¶‚ß
+	{f001} 4 1 	# ŠK‚¨‚í‚è
+	{f002} 4 54 	# “GÅ‘å”
+	{f003} 4 1 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 6 	# ƒQ[ƒgÅ‘å”
+	{f014} 4 0 	# ƒLƒƒƒbƒvÅ‘å”
+	{f005} 4 10 	# ƒ‹[ƒ€”
+	{f006} 4 0.200000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 0 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 3_MAT_d_i_m_conc.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 normal_light_cha.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 none 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 2 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{_eof} 
+}
+# TekiInfo
+{
+	15 	# num
+	$4BombOtakara 90 	# weight
+	1 	# type
+	$BombOtakara 90 	# weight
+	1 	# type
+	$BombOtakara 90 	# weight
+	1 	# type
+	$4BombOtakara 90 	# weight
+	1 	# type
+	$Bomb 90 	# weight
+	1 	# type
+	Zenmai 10 	# weight
+	5 	# type
+	Tanpopo 10 	# weight
+	5 	# type
+	Clover 10 	# weight
+	5 	# type
+	HikariKinoko 10 	# weight
+	5 	# type
+	Wakame_l 10 	# weight
+	5 	# type
+	Tukushi 10 	# weight
+	5 	# type
+	Magaret 10 	# weight
+	5 	# type
+	Ooinu_l 20 	# weight
+	1 	# type
+	KareOoinu_s 30 	# weight
+	6 	# type
+	Ooinu_s 30 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	1 	# num
+	key 10 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 1.000000 	# life
+	1 	# weight
+}
+# CapInfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 2 	# ŠK‚Í‚¶‚ß
+	{f001} 4 2 	# ŠK‚¨‚í‚è
+	{f002} 4 0 	# “GÅ‘å”
+	{f003} 4 3 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 0 	# ƒQ[ƒgÅ‘å”
+	{f014} 4 100 	# ƒLƒƒƒbƒvÅ‘å”
+	{f005} 4 2 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 2_MAT_a_m_conc.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 normal_light_cha.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 none 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 2 	# ƒ¿‘®«
+	{f012} 4 2 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{f015} 4 1 	# Version
+	{f016} 4 0.000000 	# BlackManTimer
+	{_eof} 
+}
+# TekiInfo
+{
+	1 	# num
+	Clover 6 	# weight
+	6 	# type
+}
+# ItemInfo
+{
+	3 	# num
+	key 10 	# weight
+	chess_king_white 10 	# weight
+	chess_queen_black 10 	# weight
+}
+# GateInfo
+{
+	0 	# num
+}
+# CapInfo
+{
+	2 	# num
+	0 	# captype
+	RandPom 20 	# weight
+	1 	# type
+	0 	# captype
+	Egg 10 	# weight
+	1 	# type
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿ

@@ -1,0 +1,146 @@
+# CaveInfo
+{
+	{c000} 4 4 	# ŠK‘w
+	{_eof} 
+}
+4 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 1 	# “GÅ‘å”
+	{f003} 4 0 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 1 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 1 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 1_units_houdai_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 houdai_light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 1 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	1 	# num
+	Houdai_ahiru 10 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	0 	# num
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 1 	# ŠK‚Í‚¶‚ß
+	{f001} 4 1 	# ŠK‚¨‚í‚è
+	{f002} 4 1 	# “GÅ‘å”
+	{f003} 4 0 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 4 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 1 	# ƒ‹[ƒ€”
+	{f006} 4 0.800000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 1_units_houdai2_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 houdai_light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 1 	# ƒ¿‘®«
+	{f012} 4 1 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	1 	# num
+	Houdai_ahiru 10 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	0 	# num
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 2 	# ŠK‚Í‚¶‚ß
+	{f001} 4 2 	# ŠK‚¨‚í‚è
+	{f002} 4 5 	# “GÅ‘å”
+	{f003} 4 0 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 5 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 1 	# ƒ‹[ƒ€”
+	{f006} 4 0.500000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 1_units_houdai_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 houdai_light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 0 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	1 	# num
+	BigFoot 50 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	0 	# num
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 3 	# ŠK‚Í‚¶‚ß
+	{f001} 4 3 	# ŠK‚¨‚í‚è
+	{f002} 4 5 	# “GÅ‘å”
+	{f003} 4 0 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 1 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 5 	# ƒ‹[ƒ€”
+	{f006} 4 0.500000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 1_units_houdai2_metal.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 houdai_light.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1 test 	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 0 	# ƒ¿‘®«
+	{f012} 4 0 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	1 	# num
+	BigTreasure 50 	# weight
+	1 	# type
+}
+# ItemInfo
+{
+	0 	# num
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+ÿÿÿÿÿÿÿÿÿ

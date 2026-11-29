@@ -1,0 +1,139 @@
+# Caveinfo - Made with Drought Ender's Cave Creator
+{
+	{c000} 4 2 	# Floor Count
+	{_eof} 
+}
+2 # FloorInfo
+{
+	{f000} 4 0 	# Floor Start
+	{f001} 4 0 	# Floor End
+	{f002} 4 15 	# Teki Spawns
+	{f003} 4 6 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 0 	# Place Geyser
+	{f008} -1 2_units_cent_north_tsuchi.txt 	# Units File
+	{f009} -1 normal_light_cha.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	11 	# num
+	Wealthy_gold_medal 10 	# weight
+	1 	# type
+	Fart_silver_medal 10 	# weight
+	1 	# type
+	Kogane_wadou_kaichin 10 	# weight
+	1 	# type
+	BlackPom 20 	# weight
+	1 	# type
+	Armor_be_dama_blue_l 20 	# weight
+	1 	# type
+	GasHiba 50 	# weight
+	5 	# type
+	Magaret 4 	# weight
+	6 	# type
+	Clover 4 	# weight
+	6 	# type
+	Ooinu_s 4 	# weight
+	6 	# type
+	KareOoinu_s 4 	# weight
+	6 	# type
+	UjiA_be_dama_yellow 20 	# weight
+	0 	# type
+}
+# Iteminfo
+{
+	6 	# num
+	key 10 	# weight
+	apple 10 	# weight
+	leaf_normal 10 	# weight
+	leaf_kare 10 	# weight
+	dia_a_red 10 	# weight
+	ichigo_l 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+# FloorInfo
+{
+	{f000} 4 1 	# Floor Start
+	{f001} 4 1 	# Floor End
+	{f002} 4 12 	# Teki Spawns
+	{f003} 4 5 	# Treasure Spawns
+	{f004} 4 0 	# Gate Spawns
+	{f014} 4 100 	# Dead End Percent
+	{f005} 4 3 	# Rooms Placed
+	{f006} 4 0.000000 	# Corridor Chance
+	{f007} 4 1 	# Place Geyser
+	{f008} -1 2_units_mid2_north_tsuchi.txt 	# Units File
+	{f009} -1 normal_light_cha.ini 	# Lighting File
+	{f00A} -1 none 	# Skybox
+	{f010} 4 0 	# Clog Hole
+	{f011} 4 0 	# Echo Strength
+	{f012} 4 0 	# Music Type
+	{f013} 4 0 	# Skybox Plane
+	{f015} 4 1 	# Use Capinfo
+	{f016} 4 0.000000 	# Waterwraith Timer
+	{f017} 4 0 	# Spawn Seesaw
+	{_eof} 
+}
+# TekiInfo
+{
+	11 	# num
+	Mar_key 10 	# weight
+	1 	# type
+	Wealthy_gold_medal 10 	# weight
+	1 	# type
+	Fart_silver_medal 10 	# weight
+	1 	# type
+	Kogane_wadou_kaichin 10 	# weight
+	1 	# type
+	TamagoMushi 10 	# weight
+	0 	# type
+	GasHiba 50 	# weight
+	5 	# type
+	Magaret 4 	# weight
+	6 	# type
+	Clover 4 	# weight
+	6 	# type
+	Ooinu_s 4 	# weight
+	6 	# type
+	KareOoinu_s 4 	# weight
+	6 	# type
+	Hana 20 	# weight
+	1 	# type
+}
+# Iteminfo
+{
+	5 	# num
+	leaf_yellow 10 	# weight
+	momiji_kare 10 	# weight
+	dia_a_green 10 	# weight
+	donutswhite_s 10 	# weight
+	bane_yellow 10 	# weight
+}
+# Gateinfo
+{
+	0 	# num
+}
+# Capinfo
+{
+	0 	# num
+}
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

@@ -1,0 +1,75 @@
+# BaseGen file
+9	# num gens
+# basegenn
+{
+	8 	# type [TekiF Boss]
+	-2.2 0.0 -1.1 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+{
+	7 	# type [Start]
+	0.0 0.0 375.1 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+{
+	4 	# type [Hole or Geyser]
+	0.0 0.0 -485.1 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	-363.0 0.0 -361.9 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	360.8 0.0 -366.3 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+{
+	1 	# type [TekiB Hard]
+	2.2 0.0 -269.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	1 	# min num
+	1 	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-310.2 0.0 -293.7 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	3 	# min num
+	3 	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	292.6 0.0 -300.3 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	3 	# min num
+	3 	# max num
+}
+{
+	0 	# type [TekiA Zako]
+	-4.4 0.0 -203.5 # Position 
+	0.000000 	# ang
+	0.000000 	# radius
+	3 	# min num
+	3 	# max num
+}

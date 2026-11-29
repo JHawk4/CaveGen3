@@ -1,0 +1,86 @@
+# CaveInfo
+{
+	{c000} 4 2 	# ŠK‘w
+	{_eof} 
+}
+2 # FloorInfo
+{
+	{f000} 4 0 	# ŠK‚Í‚¶‚ß
+	{f001} 4 0 	# ŠK‚¨‚í‚è
+	{f002} 4 30 	# “GÅ‘å”
+	{f003} 4 3 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 3 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 1 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 1_units_king_tsuchi.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 normal_light_lv0.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1  	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 0 	# ƒ¿‘®«
+	{f012} 4 1 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	KingChappy_gold_medal 10 	# weight
+	1 	# type
+	KingChappy 20 	# weight
+	1 	# type
+	Bomb 99 	# weight
+	0 	# type
+}
+# ItemInfo
+{
+	1 	# num
+	suit_powerup 11 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+# FloorInfo
+{
+	{f000} 4 1 	# ŠK‚Í‚¶‚ß
+	{f001} 4 1 	# ŠK‚¨‚í‚è
+	{f002} 4 30 	# “GÅ‘å”
+	{f003} 4 3 	# ƒAƒCƒeƒ€Å‘å”
+	{f004} 4 3 	# ƒQ[ƒgÅ‘å”
+	{f005} 4 1 	# ƒ‹[ƒ€”
+	{f006} 4 0.000000 	# ƒ‹[ƒg‚ÌŠ„‡
+	{f007} 4 1 	# ‹AŠÒ•¬…(1=‚ ‚è)
+	{f008} -1 1_units_king_tsuchi.txt 	# g—pƒ†ƒjƒbƒg
+	{f009} -1 normal_light_lv4.ini 	# g—pƒ‰ƒCƒg
+	{f00A} -1  	# VRBOX
+	{f010} 4 0 	# ŠK’i‚ğ‰ó‚·Šâ‚Å‰B‚·(0=ƒIƒt 1=ƒIƒ“)
+	{f011} 4 0 	# ƒ¿‘®«
+	{f012} 4 1 	# ƒÀ‘®«
+	{f013} 4 0 	# ‰B‚µ°
+	{_eof} 
+}
+# TekiInfo
+{
+	3 	# num
+	KingChappy_gold_medal 10 	# weight
+	1 	# type
+	KingChappy 20 	# weight
+	1 	# type
+	Bomb 99 	# weight
+	0 	# type
+}
+# ItemInfo
+{
+	1 	# num
+	suit_powerup 11 	# weight
+}
+# GateInfo
+{
+	1 	# num
+	gate 100.000000 	# life
+	1 	# weight
+}
+ÿÿÿ
