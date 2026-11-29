@@ -1,0 +1,407 @@
+{
+	{c000} 4 7
+	{_eof} 
+}
+7
+
+
+{
+	{f000} 4 0
+	{f001} 4 0
+	{f002} 4 16
+	{f003} 4 2
+	{f004} 4 3
+	{f005} 4 2
+	{f006} 4 0.300
+	{f007} 4 0
+	{f008} -1 3_ABE_d_pypen_dani_conc.txt
+	{f009} -1 suityu_light_lv0.ini
+	{f00A} -1 none
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 0
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+
+{
+2
+FireOtakara 100
+0 # CCID: 1
+$Bomb 30
+5 # CCID: 3
+
+}
+{
+2
+
+g_futa_kyodo 10
+flower_blue 10
+}
+{
+0
+
+}
+{
+0
+
+}
+
+{
+	{f000} 4 1
+	{f001} 4 1
+	{f002} 4 23
+	{f003} 4 2
+	{f004} 4 0
+	{f005} 4 5
+	{f006} 4 0.300
+	{f007} 4 0
+	{f008} -1 3_units_f_g_m_conc.txt
+	{f009} -1 suityu_light_lv1.ini
+	{f00A} -1 none
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 0
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+
+{
+5
+$4Frog 70
+5 # CCID: 4
+ElecOtakara 60
+1 # CCID: 6
+Kurage 30
+0 # CCID: 7
+$Bomb 3
+6 # CCID: 10
+$MaroFrog_bey_goma 10
+5 # CCID: 11
+
+}
+{
+2
+
+chess_queen_white 10
+be_dama_blue_l 10
+}
+{
+0
+
+}
+{
+1
+0
+DaiodoRed 30
+1 # CCID: 9
+
+}
+
+{
+	{f000} 4 2
+	{f001} 4 2
+	{f002} 4 17
+	{f003} 4 1
+	{f004} 4 0
+	{f005} 4 6
+	{f006} 4 0.5
+	{f007} 4 0
+	{f008} -1 3_units_h_k_pypes_conc.txt
+	{f009} -1 suityu_light_lv2.ini
+	{f00A} -1 none
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 0
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 1
+	{_eof} 
+}
+
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+
+{
+6
+SnakeCrow_whistle 10
+0 # CCID: 12
+SnakeCrow 10
+0 # CCID: 13
+Jigumo 30
+0 # CCID: 14
+MaroFrog 30
+1 # CCID: 15
+Frog 30
+1 # CCID: 16
+WaterOtakara 30
+5 # CCID: 17
+
+}
+{
+1
+
+be_dama_red_l 10
+}
+{
+0
+
+}
+{
+0
+
+}
+
+{
+	{f000} 4 3
+	{f001} 4 3
+	{f002} 4 22
+	{f003} 4 0
+	{f004} 4 3
+	{f005} 4 6
+	{f006} 4 0.5
+	{f007} 4 0
+	{f008} -1 2_units_north_pool_tile.txt
+	{f009} -1 suityu_light_lv3.ini
+	{f00A} -1 none
+	{f010} 4 1
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 0
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+
+{
+5
+Kurage 30
+0 # CCID: 19
+Fuefuki_uji_jisyaku 10
+0 # CCID: 20
+GasOtakara 60
+1 # CCID: 23
+BombSarai 1
+6 # CCID: 24
+OniKurage_flower_red 10
+1 # CCID: 20
+
+}
+{
+0
+
+}
+{
+3
+gate 6900
+1
+gate 6900
+1
+gate 6900
+1
+
+}
+{
+1
+0
+Wakame_s 30
+1 # CCID: 25
+
+}
+
+{
+	{f000} 4 4
+	{f001} 4 4
+	{f002} 4 38
+	{f003} 4 0
+	{f004} 4 3
+	{f005} 4 5
+	{f006} 4 0.7
+	{f007} 4 0
+	{f008} -1 2_units_ud_dry_tile.txt
+	{f009} -1 sniper_light_lv0.ini
+	{f00A} -1 none
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 0
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 1
+	{_eof} 
+}
+
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+
+{
+5
+Kurage_apple_blue 10
+0 # CCID: 26
+$BombOtakara 200
+5 # CCID: 27
+$BombSarai 70
+5 # CCID: 28
+$Fuefuki 10
+1 # CCID: 29
+$Chiyogami 3
+6 # CCID: 30
+
+}
+{
+0
+
+}
+{
+3
+gate 6900
+1
+gate 6900
+1
+gate 6900
+1
+
+}
+{
+0
+
+}
+
+{
+	{f000} 4 5
+	{f001} 4 5
+	{f002} 4 49
+	{f003} 4 3
+	{f004} 4 3
+	{f005} 4 7
+	{f006} 4 0.000
+	{f007} 4 1
+	{f008} -1 all_units.txt
+	{f009} -1 sniper_light_lv0.ini
+	{f00A} -1 none
+	{f010} 4 1
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 1
+	{_eof} 
+}
+
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+
+{
+8
+LeafChappy 10
+0 # CCID: 40
+SnakeCrow_ichigo_l 10
+0 # CCID: 41
+SnakeCrow 10
+0 # CCID: 42
+BombSarai 10
+0 # CCID: 43
+Kurage 10
+1 # CCID: 47
+MaroFrog 30
+1 # CCID: 50
+Frog 30
+1 # CCID: 51
+OniKurage 10
+0 # CCID: 26
+
+}
+{
+3
+
+futa_a_silver 10
+be_dama_yellow_l 10
+bird_hane 10
+}
+{
+3
+gate 6900
+1
+gate 6900
+1
+gate 6900
+1
+
+}
+{
+0
+
+}
+
+{
+	{f000} 4 6
+	{f001} 4 6
+	{f002} 4 11
+	{f003} 4 0
+	{f004} 4 3
+	{f005} 4 1
+	{f006} 4 0.000
+	{f007} 4 1
+	{f008} -1 1_ABE_king_tsuchi.txt
+	{f009} -1 sniper_light_lv0.ini
+	{f00A} -1 none
+	{f010} 4 1
+	{f011} 4 0
+	{f012} 4 1
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 1
+	{_eof} 
+}
+
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+
+{
+2
+SnakeWhole_suit_powerup 10
+1 # CCID: 57
+ElecHiba 10
+6 # CCID: 58
+
+}
+{
+0
+
+}
+{
+3
+gate 6900
+1
+gate 6900
+1
+gate 6900
+1
+
+}
+{
+1
+0
+Egg 30
+1 # CCID: 59
+
+}

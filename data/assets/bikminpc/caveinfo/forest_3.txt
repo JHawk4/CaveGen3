@@ -1,0 +1,409 @@
+{
+	{c000} 4 8
+	{_eof} 
+}
+8
+{
+	{f000} 4 0
+	{f001} 4 0
+	{f002} 4 10
+	{f003} 4 0
+	{f004} 4 0
+	{f005} 4 2
+	{f006} 4 0.05
+	{f007} 4 0
+	{f008} -1 1_MAT_ike_kusachi.txt
+	{f009} -1 kusachi_light_lv0.ini 
+	{f00A} -1 hiroba
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+{
+4
+BlueChappy 10
+1 # CCID: 1
+BlueChappy_diamond_green_l 10
+1 # CCID: 2
+BlueKochappy 50
+0 # CCID: 3
+Watage 3
+6 # CCID: 4
+}
+{
+0
+}
+{
+0
+}
+{
+0
+}
+{
+	{f000} 4 1
+	{f001} 4 1
+	{f002} 4 16
+	{f003} 4 1
+	{f004} 4 0
+	{f005} 4 3
+	{f006} 4 0.01
+	{f007} 4 0
+	{f008} -1 1_MIYA_big_kusachi.txt
+	{f009} -1 kusachi_light_lv0.ini 
+	{f00A} -1 hiroba
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+{
+3
+Jigumo 10
+6 # CCID: 5
+Watage 50
+0 # CCID: 6
+Clover 10
+1 # CCID: 7
+}
+{
+1
+diamond_blue_l 10
+}
+{
+0
+}
+{
+0
+}
+{
+	{f000} 4 2
+	{f001} 4 2
+	{f002} 4 17
+	{f003} 4 0
+	{f004} 4 0
+	{f005} 4 4
+	{f006} 4 0.01
+	{f007} 4 0
+	{f008} -1 1_units_5x5a_kusachi.txt
+	{f009} -1 kusachi_light_lv0.ini 
+	{f00A} -1 hiroba
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+{
+6
+Watage 7
+6 # CCID: 8
+Clover 3
+6 # CCID: 9
+Nekojarashi 1
+6 # CCID: 10
+UmiMushiBlind 20
+0 # CCID: 11
+UmiMushiBlind_makigai 10
+0 # CCID: 12
+Sokkuri 30
+1 # CCID: 13
+}
+{
+0
+}
+{
+0
+}
+{
+0
+}
+{
+	{f000} 4 3
+	{f001} 4 3
+	{f002} 4 25
+	{f003} 4 0
+	{f004} 4 0
+	{f005} 4 5
+	{f006} 4 0.02
+	{f007} 4 0
+	{f008} -1 1_units_big2_kusachi.txt
+	{f009} -1 kusachi_light_lv0.ini 
+	{f00A} -1 hiroba
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+{
+6
+Watage 9
+6 # CCID: 14
+Clover 5
+6 # CCID: 15
+Nekojarashi 3
+6 # CCID: 16
+DaiodoGreen 10
+5 # CCID: 17
+KumaKochappy 60
+1 # CCID: 19
+$3KumaChappy_kouseki_suisyou 10
+0 # CCID: 20
+}
+{
+0
+}
+{
+0
+}
+{
+1
+0
+$3Tobi_wadou_kaichin 10
+1 # CCID: 21
+}
+{
+	{f000} 4 4
+	{f001} 4 4
+	{f002} 4 33
+	{f003} 4 0
+	{f004} 4 0
+	{f005} 4 6
+	{f006} 4 0.02
+	{f007} 4 0
+	{f008} -1 1_units_mid_kusachi.txt
+	{f009} -1 muraon_light_lv2.ini
+	{f00A} -1 hiroba
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 2
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+{
+8
+ShijimiChou 30
+0 # CCID: 22
+Miulin 10
+1 # CCID: 24
+Qurione 20
+1 # CCID: 25
+Watage 11
+6 # CCID: 35
+Clover 7
+6 # CCID: 36
+Nekojarashi 5
+6 # CCID: 37
+DaiodoGreen 30
+5 # CCID: 38
+Wakame_s 10
+1 # CCID: 39
+}
+{
+0
+}
+{
+0
+}
+{
+6
+0
+RedPom 10
+1 # CCID: 29
+0
+WhitePom 10
+1 # CCID: 30
+0
+BluePom 10
+1 # CCID: 31
+0
+YellowPom 10
+1 # CCID: 32
+0
+BlackPom 10
+1 # CCID: 33
+0
+RandPom 10
+1 # CCID: 34
+}
+{
+	{f000} 4 5
+	{f001} 4 5
+	{f002} 4 78
+	{f003} 4 2
+	{f004} 4 0
+	{f005} 4 7
+	{f006} 4 0.03
+	{f007} 4 0
+	{f008} -1 2_ABE_units_5x5a_mid_kusachi.txt
+	{f009} -1 kumomei_light_cha.ini
+	{f00A} -1 hiroba
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+{
+10
+BombSarai 100
+0 # CCID: 40
+$Bomb 100
+5 # CCID: 41
+$4Bomb 100
+5 # CCID: 42
+$5Bomb 100
+5 # CCID: 43
+Watage 13
+6 # CCID: 44
+Clover 9
+6 # CCID: 45
+Nekojarashi 7
+6 # CCID: 46
+DaiodoGreen 50
+5 # CCID: 47
+Wakame_s 3
+6 # CCID: 48
+Chiyogami 10
+1 # CCID: 49
+}
+{
+2
+dia_a_green 10
+diamond_red_l 10
+}
+{
+0
+}
+{
+0
+}
+{
+	{f000} 4 6
+	{f001} 4 6
+	{f002} 4 67
+	{f003} 4 0
+	{f004} 4 0
+	{f005} 4 8
+	{f006} 4 0.03
+	{f007} 4 0
+	{f008} -1 2_ABE_mid_big_kusachi.txt
+	{f009} -1 kumomei_light_cha.ini
+	{f00A} -1 hiroba
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 0
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+{
+11
+Watage 15
+6 # CCID: 53
+Clover 11
+6 # CCID: 54
+Nekojarashi 9
+6 # CCID: 55
+DaiodoGreen 70
+5 # CCID: 56
+Wakame_s 5
+6 # CCID: 57
+Chiyogami 30
+1 # CCID: 58
+HikariKinoko 10
+0 # CCID: 59
+$2BombOtakara 70
+0 # CCID: 60
+$2RKabuto 70
+1 # CCID: 61
+MiniHoudai_haniwa 10
+5 # CCID: 63
+Damagumo_saru_head 10
+0 # CCID: 64
+}
+{
+0
+}
+{
+0
+}
+{
+0
+}
+{
+	{f000} 4 7
+	{f001} 4 7
+	{f002} 4 7
+	{f003} 4 0
+	{f004} 4 0
+	{f005} 4 3
+	{f006} 4 0.00
+	{f007} 4 0
+	{f008} -1 2_ABE_units_5x5a_mid_kusachi.txt
+	{f009} -1 sniper_light_lv0.ini
+	{f00A} -1 hiroba
+	{f010} 4 0
+	{f011} 4 0
+	{f012} 4 1
+	{f013} 4 1
+	{f014} 4 50
+	{f015} 4 1
+	{f016} 4 0
+	{f017} 4 0
+	{_eof} 
+}
+#	The music 'Bulblax Kingdom' will play if the Totaka file is exported from P2CC and imported properly.
+{
+2
+KingChappy_suit_fire 10
+0 # CCID: 65
+$FminiHoudai 60
+1 # CCID: 67
+}
+{
+0
+}
+{
+0
+}
+{
+0
+}
