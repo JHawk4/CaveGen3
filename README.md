@@ -262,6 +262,17 @@ after a turn, so a group with such a room overlays the spawn spots of each way i
 can be on each Challenge Mode floor, with spot maps for the fixed-layout floors. It was made once
 from generated layouts; the page and its map pictures are checked in as they are, with no build step.
 
+### Breeding Ground 2 guide
+
+`breeding-ground/` is a one-page guide for Challenge Mode runners on where the hole is on
+Breeding Ground floor 2 (CH26-2). The floor is always three rooms and eight gated alcoves; the
+game numbers the alcoves by door order, places the hole first, then the key and gold medal, then
+five Candypop Buds into the first free alcoves in that order. So the one alcove with none of them
+is the hole whenever a later alcove has a Candypop (49% of layouts), and otherwise it may be an
+empty leftover with the hole on a room's corner spot. Like the CMAL guide, the page and its map
+pictures are checked in as they are; the numbers come from
+`cargo run --release -p cavegen3 --example ch26_2_hole 400000`.
+
 ### Suggestion box
 
 `suggest.html` sends suggestions to the same Google Form as the Pikmin WR mirror (the form's
