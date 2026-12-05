@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breeding Ground 2 Hole Guide</title>
+<meta name="description" content="Where the hole is on Pikmin 2 Challenge Mode's Breeding Ground floor 2, from the order the alcoves are filled.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Same look as the CMAL guide (../cmal/): one narrow column, cards, maps with marks drawn over them. */
+:root {
+  --bg: #f6f8f3; --card: #ffffff; --fg: #1d2419; --muted: #5d6857; --line: #dfe5d8;
+  --key: #9a6a00; --key-bg: #fff4d6; --exit: #1f6f8b; --exit-bg: #e2f2f7; --accent: #3d7a2a;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141912; --card: #1c2319; --fg: #e6ece1; --muted: #9aa692; --line: #2e382a;
+  --key: #f2c14e; --key-bg: #3a2f12; --exit: #7cc8e2; --exit-bg: #15303a; --accent: #8fd06f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #141912; --card: #1c2319; --fg: #e6ece1; --muted: #9aa692; --line: #2e382a;
+  --key: #f2c14e; --key-bg: #3a2f12; --exit: #7cc8e2; --exit-bg: #15303a; --accent: #8fd06f; color-scheme: dark }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+main { max-width: 760px; margin: 0 auto; padding-block: 28px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 22px; }
+section { display: flex; flex-direction: column; gap: 10px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+h1 { font-size: 1.9rem; }
+h2 { font-size: 1.15rem; color: var(--accent); }
+p { margin: 0; }
+.lead { color: var(--muted); max-width: 62ch; }
+.rules { display: flex; flex-direction: column; gap: 10px; padding: 0; margin: 0; list-style: none; }
+.rules li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+.steps { background: var(--card); border: 2px solid var(--accent); border-radius: 10px; padding: 12px 14px 12px 34px; margin: 0;
+  display: flex; flex-direction: column; gap: 8px; }
+.tag { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+  border-radius: 4px; padding: 0 6px; margin-right: 6px; vertical-align: 1px; }
+.x { background: var(--exit-bg); color: var(--exit); }
+.pct { font-variant-numeric: tabular-nums; font-weight: 600; }
+a { color: var(--accent); }
+figure { margin: 6px 0 2px; }
+/* Map marks sit on a dark floor picture, so they use fixed colours in both themes. */
+.map { display: block; width: 100%; height: auto; border-radius: 8px; background: #0f0f0f; }
+.map .exit { fill: none; stroke: #4fd3ff; stroke-width: 3; }
+.map .spot { fill: none; stroke: #4fd3ff; stroke-width: 2; stroke-dasharray: 3 2; }
+.map .pod { fill: #ffffff; stroke: #222; stroke-width: 1.5; }
+.map .bare { fill: #1a1a1a; stroke: #ffffff; stroke-width: 2; stroke-dasharray: 4 2; }
+.map .num { font: 700 14px var(--body); text-anchor: middle; }
+.map .rl { font: 600 13px var(--body); fill: #ffffff; text-anchor: middle; paint-order: stroke; stroke: #000; stroke-width: 3px; }
+.map .door { fill: #ffffff; stroke: #1a1a1a; stroke-width: 1.5; }
+.figs { display: flex; flex-wrap: wrap; gap: 10px; }
+.figs figure { flex: 1 1 300px; min-width: 0; }
+figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend svg { width: 22px; height: 22px; flex: none; background: #0f0f0f; border-radius: 4px; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+td, th { padding: 2px 12px 2px 0; text-align: left; }
+th { font-weight: 600; color: var(--muted); }
+footer { color: var(--muted); font-size: 0.85rem; display: flex; flex-direction: column; gap: 6px; }
+</style>
+</head>
+<body>
+
+<main>
+  <header style="display:flex;flex-direction:column;gap:8px">
+    <h1>Breeding Ground 2: where's the hole?</h1>
+    <p class="lead">Breeding Ground floor 2 (CH26-2) is always built from the same parts: three identical rooms and eight alcoves, each behind a 4,000 HP gate. The order the game builds and fills them in often tells you which gate the hole is behind. Every number below comes from 400,000 layouts generated with <a href="../">CaveGen3</a>.</p>
+  </header>
+
+  <section>
+    <h2>What to do</h2>
+    <ol class="steps">
+      <li>When you land, look at the pod room's <b>corner spot</b>, on the pod's right. The hole is there <span class="pct">6%</span> of the time.</li>
+      <li>Number the alcoves in <b>door order</b> (below). Look into each one through its gate: almost every alcove has a <b>Candypop Bud</b>, the <b>key</b> or the <b>gold medal</b>. In <span class="pct">98%</span> of layouts exactly one doesn't. Call it the <b>bare alcove</b>. It has the hole or nothing.</li>
+      <li>The bare alcove <b>always has the hole</b> when it's in the pod room, in the middle room of a chain, or when a <b>later alcove has a Candypop</b>. In a fork, count only later alcoves in the same room. Break that gate.</li>
+      <li>Otherwise the bare alcove has the hole <span class="pct">66%</span> of the time. The rest of the time the hole is on another room's corner spot. Those spots have no gate, so check them before you break the gate.</li>
+    </ol>
+    <p>Step 3 decides it in <span class="pct">49%</span> of layouts. With step 1, you know where the hole is without guessing in <span class="pct">55%</span>.</p>
+  </section>
+
+  <section>
+    <h2>The floor</h2>
+    <ul class="rules">
+      <li>Three rooms, joined door to door with no hallways, and an alcove on each of the other eight doors. Every alcove has a gate, so a gate tells you nothing.</li>
+      <li><span class="tag x">Exit</span>The hole is in an alcove <span class="pct">79%</span> of the time and on a room's corner spot <span class="pct">21%</span>. Each room has one corner spot. Farther spots are likelier: about 6% for each alcove on the pod room, 11&ndash;12% for each alcove on the other two rooms.</li>
+      <li>The key and the gold medal are in alcoves <span class="pct">99%</span> of the time. Five Candypop Buds fill the remaining alcoves. Two more Candypops and two Red Bulborbs stand in the two rooms without the pod.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>1. Door order</h2>
+    <p>The game builds the pod room first, then a second room on one of its doors, then a third room on a door of either. Then it puts an alcove on every door still open, going through the rooms in the order they were built, and through each room's doors in the room's own fixed order. That's also the order it fills them in, so it's the order to number them in: 1 to 8.</p>
+    <p>All three rooms number their doors the same way. Stand in the middle with the room's corner spot on your right: door 1 is front-left, 2 front-right, 3 back-right and 4 back-left. In the pod room that's just how the pod faces when you land. Skip the doors that lead to a room.</p>
+    <ul class="rules">
+      <li><b>Chain</b> (<span class="pct">50%</span>): only one room touches the pod room. The order is pod room (3 alcoves), middle room (2), far room (3).</li>
+      <li><b>Fork</b> (<span class="pct">50%</span>): both rooms touch the pod room, which then has 2 alcoves. There's no way to tell which of the other two rooms was built first, so you only know the order inside each room.</li>
+    </ul>
+    <div class="figs">
+      <figure><svg class="map" style="max-width:399px" viewBox="0 0 399 358" role="img" aria-label="Landing view of the pod room with its doors numbered">
+        <image href="maps/landing-91867791.jpg" width="399" height="358"/>
+        <circle class="spot" cx="285" cy="270" r="9"/>
+        <circle class="door" cx="118" cy="214" r="11"/><text class="num" x="118" y="219" fill="#1a1a1a">1</text>
+        <circle class="door" cx="282" cy="214" r="11"/><text class="num" x="282" y="219" fill="#1a1a1a">2</text>
+        <circle class="door" cx="282" cy="324" r="11"/><text class="num" x="282" y="329" fill="#1a1a1a">3</text>
+        <circle class="door" cx="118" cy="324" r="11"/><text class="num" x="118" y="329" fill="#1a1a1a">4</text>
+      </svg><figcaption>What you see when you land (CaveGen3's pod view). The doors are numbered from front-left, clockwise; the corner spot (dashed ring) is on the pod's right. Here door 1 leads to the next room, so the alcoves are on doors 2, 3 and 4.</figcaption></figure>
+      <figure><svg class="map" style="max-width:440px" viewBox="0 0 440 440" role="img" aria-label="Map of seed 91867791 with the alcoves numbered in door order"><image href="maps/91867791.jpg" width="440" height="440"/><circle class="spot" cx="200" cy="360" r="7"/><circle class="spot" cx="200" cy="80" r="7"/><circle class="spot" cx="240" cy="80" r="7"/><rect class="pod" x="133" y="293" width="14" height="14" rx="2"/><text class="rl" x="140" y="210">pod room</text><text class="rl" x="120" y="120">middle</text><text class="rl" x="300" y="120">far</text><circle cx="240" cy="320" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="240" y="325" fill="#1a1a1a">1</text><circle cx="160" cy="400" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="160" y="405" fill="#1a1a1a">2</text><circle cx="40" cy="280" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="40" y="285" fill="#1a1a1a">3</text><circle class="bare" cx="40" cy="160" r="12"/><circle class="exit" cx="40" cy="160" r="17"/><text class="num" x="40" y="165" fill="#ffffff">4</text><circle cx="160" cy="40" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="160" y="45" fill="#1a1a1a">5</text><circle cx="320" cy="240" r="12" fill="#ffc83d" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="320" y="245" fill="#1a1a1a">6</text><circle cx="400" cy="160" r="12" fill="#ffc83d" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="400" y="165" fill="#1a1a1a">7</text><circle cx="280" cy="40" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="280" y="45" fill="#1a1a1a">8</text></svg><figcaption>A chain (seed 91867791): alcoves 1&ndash;3 on the pod room, 4&ndash;5 on the middle room, 6&ndash;8 on the far room. The bare alcove is 4, in the middle room: always the hole.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. How the order leaves the hole's spots</h2>
+    <p>The game fills the floor in this order:</p>
+    <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px">
+      <li><b>The hole</b> goes first, into any of the 8 alcoves or the 3 corner spots.</li>
+      <li><b>The key and the gold medal</b> go next, almost always into alcoves.</li>
+      <li><b>Five Candypop Buds</b> go into the first five alcoves, in door order, that are still empty.</li>
+    </ol>
+    <p>Eight alcoves hold the hole, the key, the medal and five Candypops. So when the hole is in an alcove, every alcove has something. When the hole is on a corner spot, one alcove is left empty: the last free one in door order, which the Candypops never reach. Either way you see one bare alcove, and the question is whether it's the hole or the leftover.</p>
+  </section>
+
+  <section>
+    <h2>3. When the Candypops give the hole away</h2>
+    <p>An empty alcove can only be the last free one in door order. So a bare alcove is the hole if:</p>
+    <ul class="rules">
+      <li>a <b>later alcove has a Candypop</b>: the Candypops would have filled the bare alcove before reaching it;</li>
+      <li>it's one of the <b>first five</b> in door order: the pod room's alcoves, and in a chain the middle room's too.</li>
+    </ul>
+    <p>Neither rule has failed in 400,000 layouts. If the bare alcove is the last one the Candypops could have reached (only the key, the medal or nothing comes after it), the Candypops can't tell you, and the hole may be on a corner spot.</p>
+    <table>
+      <tr><th></th><th>Chain</th><th>Fork</th><th>All</th></tr>
+      <tr><td>Hole on the pod room's corner spot</td><td class="pct">6%</td><td class="pct">6%</td><td class="pct">6%</td></tr>
+      <tr><td>Candypops pin it to the bare alcove</td><td class="pct">51%</td><td class="pct">47%</td><td class="pct">49%</td></tr>
+      <tr><td>Not pinned: hole in the bare alcove</td><td class="pct">23%</td><td class="pct">34%</td><td class="pct">28%</td></tr>
+      <tr><td>Not pinned: hole on another corner spot</td><td class="pct">16%</td><td class="pct">13%</td><td class="pct">15%</td></tr>
+      <tr><td>Two bare alcoves (key or medal on a room's floor)</td><td class="pct">3%</td><td class="pct">0.4%</td><td class="pct">2%</td></tr>
+    </table>
+    <div class="legend">
+      <span><svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/></svg>Candypop Bud</span>
+      <span><svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="#ffc83d" stroke="#1a1a1a" stroke-width="1.5"/></svg>Key or gold medal</span>
+      <span><svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="#1a1a1a" stroke="#fff" stroke-width="2" stroke-dasharray="4 2"/></svg>Bare alcove</span>
+      <span><svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="6" fill="none" stroke="#4fd3ff" stroke-width="2" stroke-dasharray="3 2"/></svg>Corner spot</span>
+      <span><svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="none" stroke="#4fd3ff" stroke-width="3"/></svg>Where the hole was</span>
+      <span><svg viewBox="0 0 22 22"><rect x="5" y="5" width="12" height="12" rx="2" fill="#fff" stroke="#222" stroke-width="1.5"/></svg>Pod</span>
+    </div>
+    <div class="figs">
+      <figure><svg class="map" style="max-width:440px" viewBox="0 0 440 440" role="img" aria-label="Map of seed 0A645E77, where the Candypops pin the hole"><image href="maps/0A645E77.jpg" width="440" height="440"/><circle class="spot" cx="80" cy="80" r="7"/><circle class="spot" cx="200" cy="240" r="7"/><circle class="spot" cx="360" cy="80" r="7"/><rect class="pod" x="133" y="133" width="14" height="14" rx="2"/><circle cx="40" cy="120" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="40" y="125" fill="#1a1a1a">1</text><circle cx="120" cy="40" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="120" y="45" fill="#1a1a1a">2</text><circle class="bare" cx="40" cy="320" r="12"/><circle class="exit" cx="40" cy="320" r="17"/><text class="num" x="40" y="325" fill="#ffffff">3</text><circle cx="240" cy="280" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="240" y="285" fill="#1a1a1a">4</text><circle cx="120" cy="400" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="120" y="405" fill="#1a1a1a">5</text><circle cx="320" cy="40" r="12" fill="#ffc83d" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="320" y="45" fill="#1a1a1a">6</text><circle cx="400" cy="120" r="12" fill="#ffc83d" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="400" y="125" fill="#1a1a1a">7</text><circle cx="280" cy="240" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="280" y="245" fill="#1a1a1a">8</text></svg><figcaption>Pinned (seed 0A645E77, a fork). The bare alcove is the first door of its room, and both later doors of that room have Candypops, so it's the hole, whichever room came first. Hole odds gives it 85%.</figcaption></figure>
+      <figure><svg class="map" style="max-width:440px" viewBox="0 0 440 440" role="img" aria-label="Map of seed D24F2950, where the Candypops leave the hole open"><image href="maps/D24F2950.jpg" width="440" height="440"/><circle class="spot" cx="360" cy="80" r="7"/><circle class="spot" cx="200" cy="360" r="7"/><circle class="exit" cx="200" cy="200" r="11"/><circle class="spot" cx="200" cy="200" r="5"/><rect class="pod" x="293" y="133" width="14" height="14" rx="2"/><circle cx="320" cy="40" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="320" y="45" fill="#1a1a1a">1</text><circle cx="400" cy="120" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="400" y="125" fill="#1a1a1a">2</text><circle cx="360" cy="280" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="360" y="285" fill="#1a1a1a">3</text><circle cx="240" cy="400" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="240" y="405" fill="#1a1a1a">4</text><circle cx="160" cy="320" r="12" fill="#ff7a9c" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="160" y="325" fill="#1a1a1a">5</text><circle cx="120" cy="40" r="12" fill="#ffc83d" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="120" y="45" fill="#1a1a1a">6</text><circle class="bare" cx="160" cy="240" r="12"/><text class="num" x="160" y="245" fill="#ffffff">7</text><circle cx="40" cy="120" r="12" fill="#ffc83d" stroke="#1a1a1a" stroke-width="1.5"/><text class="num" x="40" y="125" fill="#1a1a1a">8</text></svg><figcaption>Not pinned (seed D24F2950, a fork). Only the key comes after the bare alcove 7 in its room, so it could be the hole or an empty alcove. Here it's empty, and the hole is on that room's corner spot. Hole odds: 81% bare alcove, 6% each corner.</figcaption></figure>
+    </div>
+    <p>Both examples are from the layout family in the seed hunt: a fork with the pod room's two alcoves on doors 2 and 3, beside its corner spot. When both have Candypops, the hole is on each corner spot about <span class="pct">7.5%</span> of the time, and the six other alcoves share the rest, about <span class="pct">13%</span> each. The Candypops pin it in <span class="pct">39%</span>.</p>
+  </section>
+
+  <section>
+    <h2>Red Bulborbs don't rule anything out here</h2>
+    <p>On some floors an enemy next to a spot means the hole can't be there: hard enemies spawn at least 200 from the hole, special ones at least 150. The CMAL guide's red circles and Hole odds both use that. On this floor the Red Bulborbs and the floor Candypops are special enemies, but no spot the hole can use is ever within 150 of a spot they can use: the closest is 176, from a room's corner spot to the enemy spot next to it. All four always spawn, never in the pod room (they need 300 from the pod), so they tell you nothing about the hole.</p>
+  </section>
+
+  <section>
+    <h2>Compared with Hole odds</h2>
+    <p>CaveGen3's <b>Hole odds</b> (Advanced options &rarr; Scores) works out each spot's chance from everything on the map, for any Challenge Mode floor. It treats which alcoves the Candypops took as random, since the game's order can't usually be seen. On this floor you can see it: on <a href="../?sublevel=pikmin2:CH26-2&amp;seed=0A645E77&amp;holeOdds=1">0A645E77</a> Hole odds gives the bare alcove 85% where the door order makes it certain, and on <a href="../?sublevel=pikmin2:CH26-2&amp;seed=D24F2950&amp;holeOdds=1">D24F2950</a> it gives 81% where the real answer is a corner spot. Use the door order to decide the bare alcove, and Hole odds for the corner spots when it can't.</p>
+  </section>
+
+  <footer>
+    <p>The numbers come from <code>crates/cavegen3/examples/ch26_2_hole.rs</code>, which lists each layout's alcoves, contents and enemies. The rules follow the game's code as ported in <code>generate.rs</code>: alcoves are capped in the order of the open doors, the hole is placed first, then the treasures, then the alcove Candypops in that order. <a href="../cmal/">CMAL key and exit guide</a> for the other floors.</p>
+    <p>Made with CaveGen3, which matches JHawk's CaveGen (<a href="https://github.com/JHawk4/CaveGen">github.com/JHawk4/CaveGen</a>).</p>
+  </footer>
+</main>
+</body>
+</html>
